@@ -1,0 +1,94 @@
+# WORKOUTS — strength 3× a week, walk every day
+
+**The week:** 3 gym sessions, alternating **A → B → A**, then **B → A → B** the next week.
+Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute walk every day.**
+
+**Built for the low back and posture.** The squat and hinge use back-friendly versions with no bar on the spine and nothing pulled from the floor. Rows and pulldowns are normal back training. There are more pulls than presses, to bring the shoulders back.
+
+---
+
+## When
+
+| Block | Gym slot |
+|---|---|
+| **Day shifts** | Straight from work to the gym near work. Don't go home first |
+| **Night shifts** | ~16:00, before the shift |
+| **Off** | ~10:30 |
+
+- **3 sessions in any 7 days.** Rest a day between sessions when you can. **Never more than 2 days in a row.**
+- **No gym on the first off day after a night block.** That's a recovery day. During nights, train ~16:00, never after a shift.
+- **The walk:** 15 min, brisk, **every day**, gym days included. Easiest right after lunch or dinner.
+
+---
+
+## Every session — warm-up (8 min)
+
+1. **5 min** bike or incline treadmill walk
+2. **The Big 3 for the back** (~3 min):
+   - **Curl-up**: one knee bent, hands under the low back, lift head and shoulders slightly. **5 × 10 s**
+   - **Side plank**, from the knees to start: **2 × 20 s each side**, building to 30 s
+   - **Bird dog**: opposite arm and leg, back doesn't move. **6 each side, 5 s holds**
+
+## Workout A (~45 min)
+
+| # | Exercise | Sets × reps | Notes |
+|---|---|---|---|
+| 1 | **Goblet squat to a box** | 3 × 8–10 | Dumbbell at the chest. **3 s down**, touch the box, stand. Box at about knee height |
+| 2 | Dumbbell bench press | 3 × 8–12 | |
+| 3 | Seated cable row | 3 × 10–12 | Chest up, squeeze the shoulder blades together |
+| 4 | Lat pulldown | 3 × 8–12 | Pull to the upper chest |
+| 5 | Face pull | 2 × 15 | Rope to the forehead, elbows high. **The posture one** |
+| 6 | Dead bug | 2 × 8 each side | Low back stays on the floor |
+
+## Workout B (~45 min)
+
+| # | Exercise | Sets × reps | Notes |
+|---|---|---|---|
+| 1 | **Hip thrust** (barbell with pad, or machine) | 3 × 8–12 | Ribs down, **stop at level hips** with no arching. Squeeze the glutes 1 s |
+| 2 | Incline dumbbell press | 3 × 8–12 | |
+| 3 | One-arm dumbbell row | 3 × 8–12 each | Hand and knee on a bench |
+| 4 | **45° back extension** | 2 × 10–12 | Bodyweight first. Hinge at the hips and finish with the glutes, not by arching |
+| 5 | Face pull | 2 × 15 | |
+| 6 | Pallof press | 2 × 10 each side | Cable at chest height, press out, resist the twist |
+
+---
+
+## Progression — one rule
+
+**Start** at a weight you could lift for 3 more reps at the top of the range.
+
+**When every set hits the top of the range with ~2 reps still in the tank → go up the smallest step next time.**
+That means the next dumbbell, the next pin, or +5 lb total on a bar.
+
+- **Squat, hip thrust, back extension:** go up **at most once a week**, even if it feels easy.
+  Tendons and the back adapt slower than muscle does, and going up too fast is the classic way
+  a back flares up.
+- **Back extension:** add a plate (held at the chest) only after 4 pain-free weeks at bodyweight.
+- **Goblet squat outgrows the heaviest dumbbell?** Go up to 12–15 reps with it, then move to a **belt squat** if the gym has one.
+- **Missed 2+ weeks?** Restart at ~70% of your last weights and build back up.
+- Log everything in **Hevy** (routines "A" and "B"). It shows last time's weights at the rack.
+
+---
+
+## Back rules — the traffic light
+
+| | What happens | What you do |
+|---|---|---|
+| 🟢 | Back ≤ 3/10 during a set, fine next morning | Carry on |
+| 🟡 | Back **> 3/10 during a set** | Stop that exercise for today. Finish the rest |
+| 🟡 | Back **worse next morning** than usual | That exercise drops ~20% next session |
+| 🔴 | The **same exercise goes yellow twice** | Swap it for good: goblet squat → **higher box** · hip thrust → **glute bridge on the floor** · back extension → **leg curl** |
+
+Muscle soreness doesn't count. This is only about the back itself.
+
+**Not in this plan:** barbell back squat, deadlift (from the floor or blocks), leg press and hack
+squat (knees, and they don't fit a tall frame). The barbell lifts only come back after **~12 weeks with no yellow
+flags and a physio check of the hinge**.
+
+**Daily habits for the back:** get up every 30–45 min on a shift · no heavy bending in the first
+hour after waking · sleep on your side with a pillow between the knees.
+
+**See someone:**
+- **Physio:** get a check of the squat and hinge pattern.
+- **Same day, urgent care:** numbness around the groin or saddle area, new bladder or bowel trouble, leg weakness that's getting worse, or symptoms in both legs.
+- **Within days:** pain that's constant, wakes you at night and doesn't change with position, or pain running down one leg.
