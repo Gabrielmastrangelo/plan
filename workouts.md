@@ -1,6 +1,6 @@
 # WORKOUTS — strength 3× a week, walk every day
 
-**The week:** 3 gym sessions, alternating **A → B → A**, then **B → A → B** the next week.
+**The week:** 3 gym sessions, alternating **A → B → A**, then **B → A → B** the next week.  
 Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute walk every day.**
 
 **Built for the low back and posture.** The squat and hinge use back-friendly versions with no bar on the spine and nothing pulled from the floor. Rows and pulldowns are normal back training. There are more pulls than presses, to bring the shoulders back.
@@ -57,7 +57,7 @@ Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute wa
 
 **Start** at a weight you could lift for 3 more reps at the top of the range.
 
-**When every set hits the top of the range with ~2 reps still in the tank → go up the smallest step next time.**
+**When every set hits the top of the range with ~2 reps still in the tank → go up the smallest step next time.**  
 That means the next dumbbell, the next pin, or +5 lb total on a bar.
 
 - **Squat, hip thrust, back extension:** go up **at most once a week**, even if it feels easy.

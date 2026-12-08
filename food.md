@@ -28,19 +28,19 @@
 
 ## Breakfast — pick one, either any day
 
-**Oats** *(make 4 jars at a time, keeps 4 days)* — **≈ 610 kcal · 54 g**
-70 g rolled oats · 1 scoop whey · 150 g Greek yogurt 0% · 150 ml milk 2% · 80 g berries · cinnamon, pinch of salt.
+**Oats** *(make 4 jars at a time, keeps 4 days)* — **≈ 610 kcal · 54 g**  
+70 g rolled oats · 1 scoop whey · 150 g Greek yogurt 0% · 150 ml milk 2% · 80 g berries · cinnamon, pinch of salt.  
 Mix everything except the berries the night before. Add the berries when you eat it.
 
-**Egg plate** — **≈ 620 kcal · 50 g**
+**Egg plate** — **≈ 620 kcal · 50 g**  
 3 eggs + 150 g carton egg whites, scrambled in 5 g oil (1 tsp) · 80 g spinach · 30 g feta · 2 slices whole-grain bread.
 
 ## Snack — pick one
 
-**Shake** *(just for you, has peanut butter)* — **≈ 485 kcal · 39 g**
+**Shake** *(just for you, has peanut butter)* — **≈ 485 kcal · 39 g**  
 1 scoop whey · 300 ml milk 2% · 1 banana · 15 g peanut butter (1 tbsp). Blend.
 
-**Yogurt bowl** — **≈ 500 kcal · 38 g**
+**Yogurt bowl** — **≈ 500 kcal · 38 g**  
 300 g Greek yogurt 0% · 35 g granola · 100 g berries · 10 g honey (½ tbsp) · 15 g almonds (~12).
 
 *Whey max 2 scoops a day, so oats + shake is the limit.*
@@ -219,9 +219,9 @@ Mix everything except the berries the night before. Add the berries when you eat
 
 ## Shopping staples (Costco + top-up)
 
-**Protein:** chicken breast + thighs · extra-lean ground turkey · extra-lean ground beef · top sirloin · pork tenderloin · canned tuna · eggs + carton egg whites · Greek yogurt 0% · whey
-**Carbs:** rice · pasta · rolled oats · sweet potatoes · whole-grain bread · granola · canned beans and chickpeas
-**Veg/fruit:** frozen broccoli, green beans, peas, corn, berries · onions · peppers · carrots · cucumbers · tomatoes · spinach · bananas
+**Protein:** chicken breast + thighs · extra-lean ground turkey · extra-lean ground beef · top sirloin · pork tenderloin · canned tuna · eggs + carton egg whites · Greek yogurt 0% · whey  
+**Carbs:** rice · pasta · rolled oats · sweet potatoes · whole-grain bread · granola · canned beans and chickpeas  
+**Veg/fruit:** frozen broccoli, green beans, peas, corn, berries · onions · peppers · carrots · cucumbers · tomatoes · spinach · bananas  
 **Pantry:** olive oil · sesame oil · soy sauce · oyster sauce · honey · gochujang · pesto · salsa · crushed tomatoes · tomato paste · stock · spices · feta · parmesan · cheddar · peanut butter · almonds
 
 *The macros are estimates from standard nutrition data, good to about ±10%. The scale and the regular weight check are what actually set the calories.*
