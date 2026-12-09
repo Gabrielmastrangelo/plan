@@ -9,6 +9,7 @@
 | **[Mara](mara.md)** | Mara | Her day, iron, weekly weigh-in, to-do |
 | **[Meals](meals.md)** | Both | When to eat and what: Gabe (day / night / off) and Mara, plus breakfast + snack recipes |
 | **[Workouts](workouts.md)** | Gabe | Strength A/B 3× a week, the daily walk |
+| **[Sports](sports.md)** | Gabe | Learning badminton, then squash: phases, where to go, calls to make |
 | **[Habits](habits.md)** | Gabe | How to stick to it: *Atomic Habits* applied to this plan |
 | **[Groceries](groceries.html)** | Both | Tap the next meals → one combined shopping list |
 | **Log** (phone shortcut, not on the site) | Gabe | One line every morning: weight + on plan y/n |

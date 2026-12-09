@@ -10,6 +10,7 @@
 | **[Meals](meals.md)** | When to eat on day / night / off, and the breakfast + snack recipes |
 | **[Food](food.md)** | The 12 shared recipes. You eat the **big** containers |
 | **[Workouts](workouts.md)** | Strength A/B 3× a week, the daily walk, progression, back rules |
+| **[Sports](sports.md)** | Badminton → squash trial, Jan–Mar |
 | **Log** (phone shortcut, not on the site) | One line every morning: weight + on plan y/n |
 
 ---
@@ -77,3 +78,4 @@ Never judge a single day's weight. It's mostly water.
 - [ ] First shared cook day: pair **A** from [Food](food.md)
 - [ ] Blood-pressure reading at a pharmacy machine (BMI + apnea; still never done)
 - [ ] Measure waist at the navel, once a month
+- [ ] **Make the 3 sports calls** (Stage 18, Badminton Vancouver, Bonsor) — [Sports](sports.md)
