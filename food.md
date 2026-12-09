@@ -9,7 +9,7 @@ p.credit{font-size:.7em;color:#888;margin:.2em 0 1em}
 </style>
 
 
-**One pot, two sizes.** Every recipe makes **4 big containers (≈ 750 kcal · ~60 g protein)** and **4 small containers (≈ 450 kcal · ~36 g)**. Who eats which size, and the rest of each person's day, is in their own file.
+**One pot, two sizes.** Every recipe makes **4 big containers (≈ 750 kcal · ~60 g protein)** and **4 small containers (≈ 450 kcal · ~36 g)**. Who eats which size, when to eat, and breakfast and snacks are in [Meals](meals.md).
 
 **How it runs:**
 1. **Cook 1 pair (2 recipes) every 4 days.** That gives 16 containers, which is 4 days of lunch and dinner for both of you.

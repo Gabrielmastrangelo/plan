@@ -23,7 +23,7 @@
 |---|---|---|
 | **06:30** | Breakfast: **Oats** jar | Work |
 | **12:00** | Lunch: big container | Work |
-| **15:30** | Snack: **Yogurt bowl**, or the shake made the night before | Work. It's also the fuel for the gym |
+| **15:30** | Snack: **Yogurt bowl**, or the shake made the night before (keep it cold; add the banana fresh if you can) | Work. It's also the fuel for the gym |
 | 18:10 | *Gym near work, if it's a gym day* | |
 | **19:30** | Dinner: big container, then the 15-min walk | Home |
 
@@ -36,9 +36,9 @@
 | ~13:30 | *Wake up* | |
 | **14:00** | Breakfast: **Egg plate** or Oats | Home |
 | 16:00 | *Gym near home, if it's a gym day* | |
-| **17:00** | Lunch: big container, the main meal before the shift | Home |
-| **23:30** | Dinner: big container | Work |
-| **03:00** | Snack: **Yogurt bowl** (or the shake made at home). It gets you through the worst hour | Work |
+| **17:00** | Lunch: big container, right after the gym (or pack it and eat it at work if you're short on time) | Home |
+| **22:30** | Dinner: big container | Work |
+| **03:00** | Snack: **Yogurt bowl** (or the shake, kept cold). It gets you through the worst hour | Work |
 | 06:30 | *Home. Nothing to eat. Sleep* | |
 
 - **Last coffee ~01:00**, so it's out of the system by bedtime.
