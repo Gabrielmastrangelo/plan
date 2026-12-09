@@ -40,8 +40,9 @@ The recipes (oats, egg muffins, bread with coffee, snacks), what time to eat, an
 1. **Lunch and dinner are your iron meals.** The ★ recipes in [Food](food.md) (red meat or beans, plus vitamin C) have the most. A squeeze of lime or an orange alongside helps the rest.
 2. **No coffee or tea within ~1 h of lunch or dinner.** They can cut iron absorption roughly in half. **The afternoon office coffee is the one to watch.** Coffee at breakfast is fine.
 3. **Don't add dairy to lunch or dinner** (a glass of milk, a yogurt on the side). Calcium competes with iron. The bit of cheese or cream already in some recipes is fine.
-4. **Collagen:** keep it if you like it, but don't count it toward your 100–115 g. It's an incomplete protein, and it does nothing for iron.
-5. **Pills — ask the doctor, not this page.** Things to ask about:
+4. **Eating out:** red meat or beans + lime, salsa or salad is your best iron meal. Ideas and our spots: [Meals](meals.md) → *Eating out*.
+5. **Collagen:** keep it if you like it, but don't count it toward your 100–115 g. It's an incomplete protein, and it does nothing for iron.
+6. **Pills — ask the doctor, not this page.** Things to ask about:
    - Taking them **every other day**: research shows it absorbs better and upsets the stomach less than daily.
    - A **gentler form** (e.g. iron bisglycinate) if they make you feel sick.
    - Taking them with **orange juice or an orange**, away from coffee, tea and dairy.

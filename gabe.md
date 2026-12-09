@@ -38,7 +38,7 @@
 
 ## Eating out and drinks
 
-- **Order:** a protein + vegetables + one starch. No bread basket, no appetizer. That counts as `y`.
+- **Order:** a protein + vegetables + one starch. No bread basket, no appetizer. That counts as `y`. What to order by cuisine and our spots: [Meals](meals.md) → *Eating out*.
 - **Drinks:** max 3, spirit + soda. **None in the 3 hours before bed** (sleep apnea).
 - **Anything unplanned adds to the day. It never replaces a meal.** Don't skip dinner to make up for lunch out.
 

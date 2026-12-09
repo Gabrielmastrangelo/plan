@@ -26,7 +26,7 @@
 ## Rules for both
 
 - **Anything unplanned adds to the day. It never replaces a meal.**
-- **Eating out:** a protein + vegetables + one starch. No bread basket, no appetizer.
+- **Eating out:** a protein + vegetables + one starch. No bread basket, no appetizer. What to order and our spots: [Meals](meals.md) → *Eating out*.
 - **Don't like a recipe?** Cross it out and swap in a backup from [Food](food.md).
 
 ---

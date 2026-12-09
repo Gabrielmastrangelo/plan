@@ -140,3 +140,45 @@ Weigh once a week, same weekday, in the morning before food. Every 4 weeks, aver
 ## Eating out
 
 A protein + vegetables + one starch. No bread basket, no appetizer. Don't skip a meal to make up for it.
+
+- **Mara's portion:** her meal is ~450 kcal, which is about **half of a normal restaurant plate**. Order the smaller size (lunch portion, ¼ chicken, kids' or half order) or leave the rest. **Don't box leftovers.** The fridge is already planned to the day, so a doggy bag pushes a container past day 4.
+- **Sauce and dressing on the side.** Swap fries for salad when the dish already has rice or potato.
+- **Mara's iron:** pick red meat or beans with something fresh (lime, lemon, salsa, peppers, tomato salad). No coffee, tea or milkshake **within ~1 h** of the meal.
+- **Gabe's drinks:** max 3, spirit + soda, none in the 3 h before bed.
+
+### What to order, by cuisine
+
+| Cuisine | Order | Skip |
+|---|---|---|
+| **Peruvian** 🇵🇪 | Pollo a la brasa + salad + rice **or** fries · lomo saltado · ceviche | Fries *and* rice together, mayo sauces |
+| **Brazilian** 🇧🇷 | PF: picanha or frango + arroz + feijão + salad | Farofa, fried sides; rodízio only as a planned treat |
+| **Vietnamese** | Pho (extra meat) · vermicelli bowl with grilled meat | Fried spring rolls, iced coffee with the meal |
+| **Japanese** | Sashimi, chirashi, poke, teriyaki + rice + salad | Tempura, mayo or "crunch" rolls |
+| **Korean** | Bulgogi or galbi + banchan + one rice | Fried chicken, japchae on top of rice |
+| **Mexican** | Fajitas (2–3 tortillas) · burrito bowl (protein + beans + veg + salsa, one scoop of rice) | Chips, queso, sour cream, giant burritos |
+| **Greek** | Souvlaki + Greek salad + rice **or** potatoes | Pita *and* rice |
+| **Steakhouse** | Sirloin or filet + veg + baked potato | Ribeye, creamed sides, loaded potato |
+| **Indian** | Tandoori or tikka + dal + rice **or** naan | Butter chicken, korma, creamy curries |
+
+### Our spots
+
+*Check they're open before going. Found Dec 2026.*
+
+**Metrotown (after the move)**
+
+| Place | Order |
+|---|---|
+| **Nando's**, Metrotown | Gabe: ½ chicken + 1 side. Mara: ¼ chicken + 1 side. Side = salad **or** rice |
+| **Earls**, Station Square | Poke bowl, or steak / salmon with veg |
+| **Mineiros Brazilian Bistro**, 7542 Edmonds St | Picanha + arroz + feijão + salad (best iron meal for Mara) |
+| **Sooda Korean BBQ**, Brentwood | Bulgogi + banchan + one rice. Cash or debit only |
+| **Mall food courts** (Crystal Mall, Metropolis) | Grilled skewers, pho, or a rice plate with lean meat + greens. Skip anything fried |
+
+**East Vancouver (until the move)**
+
+| Place | Order |
+|---|---|
+| **Phở Duy**, 1996 Kingsway | Beef pho, extra meat |
+| **Bun Cha Ca Hoang Yen**, 5155 Victoria Dr | Fish cake noodle soup (may be cash only) |
+| **Cafe Dang Anh**, 5186 Victoria Dr | Phở đặc biệt |
+| **My Chau**, 1715 Kingsway | Phở đặc biệt |
