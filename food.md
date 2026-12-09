@@ -15,7 +15,7 @@ p.credit{font-size:.7em;color:#888;margin:.2em 0 1em}
 1. **Cook 1 pair (2 recipes) every 4 days.** That gives 16 containers, which is 4 days of lunch and dinner for both of you.
 2. **Go down the pairs in order** (A, B, … F, then start again). There's nothing to choose.
 3. **Split by weight.** Weigh the pot, then **big = pot ÷ 6.4** and **small = big × 0.6**. For bowls with separate parts (rice + main), do it for each part. Write the two numbers on tape and stick it on the pot. No weighing at mealtime.
-4. **Everything goes in the fridge within 1 h. Fridge = 4 days:** cook day is day 0, and the containers are eaten on days 1–4. **Check your fridge fits 16 containers plus the week's dairy.** The fridge must be 4 °C or colder (keep a thermometer in it). **Eat #7 and #12 in days 1–2.** Reheat until steaming hot all the way through. At work, the containers go in the office fridge or a bag with an ice pack.
+4. **Everything goes in the fridge within 1 h. Fridge = 4 days:** cook day is day 0, and the containers are eaten on days 1–4. **Check your fridge fits 16 containers, up to 8 oat jars and the week's dairy.** The fridge must be 4 °C or colder (keep a thermometer in it). **Eat #7 and #12 in days 1–2.** Reheat until steaming hot all the way through. At work, the containers go in the office fridge or a bag with an ice pack.
 5. **During a 7-day work block:** cook 1 pair the day before it starts and 1 pair on day 4. The freezer is too small to cook ahead.
 6. **The freezer only holds frozen veg, berries and shrimp.** Meat is bought fresh for each cook, and cooked food isn't frozen.
 7. **Measure the oil.** It's the one thing that quietly adds 200+ kcal.
@@ -386,6 +386,31 @@ p.credit{font-size:.7em;color:#888;margin:.2em 0 1em}
 
 </div>
 </div>
+
+---
+
+<a id="oats"></a>
+## Breakfast — overnight oats
+
+**Make them on cook day: one jar for each oats breakfast in the next 4 days** (up to 4 each; fewer on days with the egg plate, the muffins or weekend bread). They keep 4 days in the fridge, the same as the containers. A jar not eaten by day 4 goes in the bin. Eat cold.
+
+| Per jar | Gabe | Mara |
+|---|---|---|
+| Rolled oats | 70 g | 45 g |
+| Whey | 1 scoop | 20 g (⅔ scoop) |
+| Greek yogurt 0% | 150 g | 120 g |
+| Milk 2% | 150 ml | 100 ml |
+| Honey | 10 g (½ tbsp) | 10 g (½ tbsp) |
+| Cinnamon, pinch of salt | ✓ | ✓ |
+| Berries (frozen is fine) | 80 g | 80 g |
+| **≈ kcal · protein** | **640 · 54 g** | **445 · 40 g** |
+
+**For 8 jars (4 each):** 460 g oats · 4 scoops + 80 g whey · 1.1 kg yogurt · 1 L milk · 80 g honey · 640 g berries.
+
+1. First stir the whey into the milk in the jar, so it doesn't clump. Then add the oats, yogurt, honey, cinnamon and salt.
+2. Stir well, lid on, straight into the fridge.
+3. When you take a jar out, add the berries on top. Frozen ones take about an hour to thaw, and a bit icy is fine. Or add them the night before: they thaw overnight and only stain the oats a little.
+4. Taking it to work? Keep it cold (office fridge or a bag with an ice pack) until you eat it.
 
 ---
 

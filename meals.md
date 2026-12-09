@@ -58,8 +58,7 @@
 
 ### What's in breakfast and the snack
 
-**Oats** *(make 4 jars at a time, keeps 4 days)* **≈ 640 kcal · 54 g**  
-70 g rolled oats · 1 scoop whey · 150 g Greek yogurt 0% · 150 ml milk 2% · 80 g berries · 10 g honey (½ tbsp) · cinnamon, pinch of salt. Mix everything except the berries the night before. Add the berries when you eat it.
+**Oats** **≈ 640 kcal · 54 g**: the overnight oats jar, Gabe's size. Recipe: [Food → Overnight oats](food.md#oats).
 
 **Egg plate** **≈ 620 kcal · 50 g**  
 3 eggs + 150 g carton egg whites, scrambled in 5 g oil (1 tsp) · 80 g spinach · 30 g feta · 2 slices whole-grain bread.
@@ -108,8 +107,7 @@ Never judge a single day. It's mostly water.
 
 ### What's in breakfast and the snack
 
-**Overnight oats** *(make 4 jars at a time, keeps 4 days, eat cold)* **≈ 445 kcal · 40 g**  
-45 g rolled oats · 20 g whey (⅔ scoop) · 120 g Greek yogurt 0% · 100 ml milk 2% · 80 g berries · 10 g honey (½ tbsp) · cinnamon, pinch of salt. Mix everything except the berries the night before. Add the berries in the morning.
+**Overnight oats** **≈ 445 kcal · 40 g**: Mara's size. Recipe: [Food → Overnight oats](food.md#oats).
 
 **Egg muffin pack** **≈ 425 kcal · 33 g**  
 *One batch (keeps 4 days in the fridge):* 8 eggs · 400 g carton egg whites · 150 g spinach, chopped · 2 bell peppers, diced · 60 g feta · salt, pepper. Whisk and pour into **2 greased 12-cup muffin tins** (24 small muffins). Bake 180 °C for 18–20 min, until set in the middle.  
