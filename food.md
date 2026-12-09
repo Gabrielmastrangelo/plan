@@ -1,5 +1,14 @@
 # FOOD — the shared recipes
 
+<style>
+.recipe{display:flex;flex-wrap:wrap;gap:0 2em}
+.recipe .ing{flex:1 1 240px}
+.recipe .steps{flex:1.5 1 300px}
+img.dish{width:100%;max-height:280px;object-fit:cover;border-radius:8px;margin-top:.5em}
+p.credit{font-size:.7em;color:#888;margin:.2em 0 1em}
+</style>
+
+
 **One pot, two sizes.** Every recipe makes **4 big containers (≈ 750 kcal · ~60 g protein)** and **4 small containers (≈ 450 kcal · ~36 g)**. Who eats which size, and the rest of each person's day, is in their own file.
 
 **How it runs:**
@@ -29,24 +38,32 @@
 
 | # | Recipe | Big | Small | Iron | Reheat? |
 |---|---|---|---|---|---|
-| 1 | Arroz chaufa de pollo 🇵🇪 | 765 · 61 g | 460 · 37 g | | yes |
-| 2 | Turkey chili with rice | 750 · 57 g | 450 · 34 g | ★ | yes |
-| 3 | PF brasileiro — arroz, feijão, carne moída, couve 🇧🇷 | 750 · 61 g | 450 · 37 g | ★ | yes |
-| 4 | Lomo saltado 🇵🇪 | 730 · 61 g | 440 · 36 g | ★ | yes |
-| 5 | Galinhada 🇧🇷 | 760 · 60 g | 455 · 36 g | | yes |
-| 6 | Turkey & lentil bolognese | 770 · 61 g | 460 · 37 g | ★ | yes |
-| 7 | Pollo a la brasa bowl with ají verde 🇵🇪 | 750 · 65 g | 450 · 39 g | | yes (salad + sauce cold) |
-| 8 | Strogonoff de frango 🇧🇷 | 735 · 67 g | 440 · 40 g | | yes |
-| 9 | Seco de res con frejoles 🇵🇪 | 750 · 61 g | 450 · 36 g | ★ | yes |
-| 10 | Escondidinho de frango 🇧🇷 | 765 · 64 g | 460 · 38 g | | yes |
-| 11 | Tallarines verdes con bistec 🇵🇪 | 750 · 68 g | 450 · 41 g | ★ | yes |
-| 12 | Shrimp poke bowl | 745 · 64 g | 450 · 38 g | | **no, eat cold** |
+| 1 | [Arroz chaufa de pollo 🇵🇪](#r1) | 765 · 61 g | 460 · 37 g | | yes |
+| 2 | [Turkey chili with rice](#r2) | 750 · 57 g | 450 · 34 g | ★ | yes |
+| 3 | [PF brasileiro — arroz, feijão, carne moída, couve 🇧🇷](#r3) | 750 · 61 g | 450 · 37 g | ★ | yes |
+| 4 | [Lomo saltado 🇵🇪](#r4) | 730 · 61 g | 440 · 36 g | ★ | yes |
+| 5 | [Galinhada 🇧🇷](#r5) | 760 · 60 g | 455 · 36 g | | yes |
+| 6 | [Turkey & lentil bolognese](#r6) | 770 · 61 g | 460 · 37 g | ★ | yes |
+| 7 | [Pollo a la brasa bowl with ají verde 🇵🇪](#r7) | 750 · 65 g | 450 · 39 g | | yes (salad + sauce cold) |
+| 8 | [Strogonoff de frango 🇧🇷](#r8) | 735 · 67 g | 440 · 40 g | | yes |
+| 9 | [Seco de res con frejoles 🇵🇪](#r9) | 750 · 61 g | 450 · 36 g | ★ | yes |
+| 10 | [Escondidinho de frango 🇧🇷](#r10) | 765 · 64 g | 460 · 38 g | | yes |
+| 11 | [Tallarines verdes con bistec 🇵🇪](#r11) | 750 · 68 g | 450 · 41 g | ★ | yes |
+| 12 | [Shrimp poke bowl](#r12) | 745 · 64 g | 450 · 38 g | | **no, eat cold** |
 
 *(kcal · protein per container)*
 
 ---
 
+<a id="r1"></a>
 ### 1. Arroz chaufa de pollo 🇵🇪
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Arroz_chaufa_especial_12032009.JPG/500px-Arroz_chaufa_especial_12032009.JPG" alt="Arroz chaufa de pollo 🇵🇪">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Arroz_chaufa_especial_12032009.JPG">Dtarazona</a>, public domain, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.5 kg boneless skinless chicken thighs, diced
 - 480 g rice (≈ 2⅔ cups dry). **Cook it the day before if you can**: cold rice fries better
 - 6 eggs
@@ -54,12 +71,26 @@
 - 25 g oil (2 tbsp) + 5 g sesame oil (1 tsp)
 - 100 ml soy sauce · 30 g oyster sauce (2 tbsp) · 3 garlic cloves · 1 tbsp grated ginger
 
+</div>
+<div class="steps" markdown="1">
+
 1. Cook the rice and spread it on a sheet pan to cool.
 2. Scramble the eggs in 1 tsp of the oil and set them aside.
 3. Sear the chicken in the rest of the oil with the garlic and ginger, in 2 batches, 6–7 min. Add the peppers and peas, 3 min.
 4. **In 2 batches** (it won't all fit at once): half the chicken mix, half the rice, half the soy and oyster sauce. Stir-fry on high heat for 3–4 min. Fold in half the eggs, green onion and sesame oil. Repeat, then split.
 
+</div>
+</div>
+
+<a id="r2"></a>
 ### 2. Turkey chili with rice ★
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Chili_con_carne_%283333031937%29.jpg/500px-Chili_con_carne_%283333031937%29.jpg" alt="Turkey chili with rice">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Chili_con_carne_(3333031937).jpg">Miia Ranta from Finland</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.35 kg extra-lean ground turkey (93%)
 - 280 g rice (≈ 1½ cups dry)
 - 800 g kidney beans, drained (≈ 2 large cans)
@@ -68,11 +99,25 @@
 - 15 g oil (1 tbsp)
 - 3 tbsp chili powder · 1½ tbsp cumin · 2 tsp smoked paprika · salt
 
+</div>
+<div class="steps" markdown="1">
+
 1. Soften the onions and peppers in the oil, 5 min. Add the turkey and brown it.
 2. Add the spices, tomatoes and beans. Simmer 20 min.
 3. Cook the rice. Split the rice and the chili.
 
+</div>
+</div>
+
+<a id="r3"></a>
 ### 3. PF brasileiro — arroz, feijão, carne moída e couve 🇧🇷 ★
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Prato_Brasileiro_1.jpg/500px-Prato_Brasileiro_1.jpg" alt="PF brasileiro — arroz, feijão, carne moída e couve 🇧🇷">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Prato_Brasileiro_1.jpg">Urko.chief</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.4 kg extra-lean ground beef (93%)
 - 360 g rice (≈ 2 cups dry)
 - 800 g black beans, drained (≈ 2 large cans) + 300 ml water
@@ -81,13 +126,27 @@
 - 25 g oil (2 tbsp), shared between the three pans
 - 6 garlic cloves · 2 bay leaves · 1 tsp cumin · salt, pepper · 1 lime
 
+</div>
+<div class="steps" markdown="1">
+
 1. Cook the rice.
 2. **Feijão:** fry ½ onion and 2 garlic cloves in 1 tsp oil. Add the beans, water, bay leaves and salt. Simmer 15 min, then mash a ladleful against the pot to thicken it.
 3. **Carne moída:** brown the beef in 1 tbsp oil. Add the rest of the onion, 2 garlic cloves, the tomatoes and cumin. Cook 10 min.
 4. **Couve:** 2 garlic cloves in the last of the oil, add the couve and toss 2 min. Squeeze the lime over it. The lime's vitamin C helps the iron.
 5. Split each of the four parts.
 
+</div>
+</div>
+
+<a id="r4"></a>
 ### 4. Lomo saltado 🇵🇪 ★
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Lomo_saltado_13012008.JPG/500px-Lomo_saltado_13012008.JPG" alt="Lomo saltado 🇵🇪">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Lomo_saltado_13012008.JPG">Dtarazona</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.5 kg top sirloin, fat trimmed, thick strips
 - 400 g rice (≈ 2¼ cups dry)
 - 800 g yellow potatoes, cut into thick fries
@@ -97,12 +156,26 @@
 - 30 g oil (2 tbsp): 1 tbsp for the potatoes, 1 tbsp for the beef
 - 4 garlic cloves · 1 tsp cumin · cilantro
 
+</div>
+<div class="steps" markdown="1">
+
 1. Toss the potatoes in 1 tbsp oil and salt. Roast at 220 °C for 30–35 min, flipping once. Cook the rice.
 2. Sear the beef over very high heat in batches, 2 min per batch. It has to sear, not stew.
 3. Same pan: the onion for 2 min (it should stay crunchy), then the garlic, cumin and ají. Return the beef, add the soy and vinegar, then the tomatoes for 1 min. Cilantro off the heat.
 4. Split. **Potatoes on top or in their own corner** so they don't soak up the sauce.
 
+</div>
+</div>
+
+<a id="r5"></a>
 ### 5. Galinhada — Brazilian chicken & rice 🇧🇷
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Prato_de_galinhada.jpg/500px-Prato_de_galinhada.jpg" alt="Galinhada — Brazilian chicken &amp; rice 🇧🇷">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Prato_de_galinhada.jpg">Márcia Cristina Machado</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.6 kg boneless skinless chicken thighs, cubed
 - 560 g rice (≈ 3 cups dry)
 - 1 onion · 1 carrot · 1 bell pepper, diced
@@ -112,11 +185,25 @@
 - 1.4 L chicken stock
 - 4 garlic cloves · 1½ tsp turmeric (açafrão) · 1½ tsp paprika · salt · parsley/green onion
 
+</div>
+<div class="steps" markdown="1">
+
 1. Brown the chicken in the oil with the garlic, turmeric and paprika. Use the 8 L pot.
 2. Add the onion, carrot and pepper, then the tomato paste, then the rice. Stir 1 min.
 3. Add the stock, cover and simmer on low for 20 min. Stir in the peas and leave covered 5 min. Split.
 
+</div>
+</div>
+
+<a id="r6"></a>
 ### 6. Turkey & lentil bolognese ★
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Spaghetti_Bolognese.jpg/500px-Spaghetti_Bolognese.jpg" alt="Turkey &amp; lentil bolognese">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese.jpg">Wikimedia Commons</a>, public domain</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.3 kg extra-lean ground turkey (93%)
 - 200 g red lentils (dry, rinsed). They melt into the sauce
 - 360 g pasta (dry)
@@ -126,22 +213,50 @@
 - 32 g parmesan
 - 3 garlic cloves · 1½ tbsp Italian herbs · salt, pepper
 
+</div>
+<div class="steps" markdown="1">
+
 1. Soften the onion, carrot and mushrooms in the oil, 6 min. Add the turkey and brown it.
 2. Add the tomatoes, water, lentils and herbs. Simmer 25 min, until the lentils have dissolved.
 3. Cook the pasta, then mix it in. Split and sprinkle the parmesan over all 8.
 
+</div>
+</div>
+
+<a id="r7"></a>
 ### 7. Pollo a la brasa bowl with ají verde 🇵🇪
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pollo_a_la_brasa_pierna_con_papas.JPG/500px-Pollo_a_la_brasa_pierna_con_papas.JPG" alt="Pollo a la brasa bowl with ají verde 🇵🇪">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Pollo_a_la_brasa_pierna_con_papas.JPG">Dtarazona</a>, public domain, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.7 kg boneless skinless chicken thighs, fat trimmed
 - **Marinade:** 60 ml soy sauce · 30 g ají panca paste (or 1 tbsp paprika + 1 tsp chili flakes) · 15 g oil (1 tbsp) · 2 limes · 5 garlic cloves · 2 tsp cumin · 1 tsp oregano · 1 tsp black pepper
 - 520 g rice (≈ 2¾ cups dry)
 - **Salad (kept raw):** 300 g tomato · 300 g cucumber · 1 red onion · lime, salt
 - **Ají verde:** 250 g Greek yogurt 0% · 1 bunch cilantro · 2 jalapeños, seeded · 40 g queso fresco (or feta) · 1 garlic clove · 1 lime · salt. Blend.
 
+</div>
+<div class="steps" markdown="1">
+
 1. **The night before:** blend the marinade and coat the chicken.
 2. Roast at 220 °C for 25 min. Rest 5 min, then slice. Cook the rice.
 3. Build the bowls. **The salad and the ají verde go in separate small containers** and are added after reheating.
 
+</div>
+</div>
+
+<a id="r8"></a>
 ### 8. Strogonoff de frango 🇧🇷
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Beef_Stroganoff-03.jpg/500px-Beef_Stroganoff-03.jpg" alt="Strogonoff de frango 🇧🇷">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Beef_Stroganoff-03.jpg">V 2</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.6 kg chicken breast, cubed. The sauce keeps it juicy
 - 560 g rice (≈ 3 cups dry)
 - 500 g mushrooms, sliced · 2 onions, diced
@@ -150,14 +265,28 @@
 - 200 ml water
 - 15 g oil (1 tbsp) · 3 garlic cloves · 1 tsp paprika · salt, pepper
 
+</div>
+<div class="steps" markdown="1">
+
 1. Brown the chicken in the oil in batches and set it aside.
 2. Cook the onion and mushrooms 6–8 min, until their liquid has cooked off. Add the garlic.
 3. Add the tomato paste, ketchup, mustard, paprika and 200 ml water. Return the chicken and simmer 8 min.
 4. Off the heat, stir in the cream (don't let it boil). Cook the rice. Split.
 
+</div>
+</div>
+
 *Batata palha on top at the table is optional, not in the numbers: +55 kcal per 10 g.*
 
+<a id="r9"></a>
 ### 9. Seco de res con frejoles 🇵🇪 ★
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Seco_y_frejoles.jpg/500px-Seco_y_frejoles.jpg" alt="Seco de res con frejoles 🇵🇪">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Seco_y_frejoles.jpg">MiguelAlanCS</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.4 kg lean stewing beef (outside round or blade, trimmed), 3 cm cubes
 - 800 g canary beans (mayocoba), drained (≈ 2 cans), or pinto beans
 - 400 g rice (≈ 2¼ cups dry)
@@ -167,11 +296,25 @@
 - 500 ml beef stock
 - 20 g oil (1½ tbsp) · 5 garlic cloves · 1 tsp cumin · salt, pepper
 
+</div>
+<div class="steps" markdown="1">
+
 1. Brown the beef in the oil, in batches.
 2. Same pot: the onion, garlic, ají and cumin, 5 min. Add the cilantro purée, stock and beef. Cover and simmer on low for **1 h 30 min** (pressure cooker: 35 min). Add the carrots for the last 20 min and the peas for the last 5.
 3. Warm the beans with a ladle of the stew liquid and mash a few. Cook the rice. Split all three.
 
+</div>
+</div>
+
+<a id="r10"></a>
 ### 10. Escondidinho de frango 🇧🇷
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Escondidinho_de_carne_seca.jpg/500px-Escondidinho_de_carne_seca.jpg" alt="Escondidinho de frango 🇧🇷">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Escondidinho_de_carne_seca.jpg">mpellegr from Barcelona, Spain</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.5 kg chicken breast
 - 1.3 kg frozen cassava (mandioca), peeled
 - 200 ml milk 2% · 150 g light cream cheese (or requeijão light)
@@ -179,23 +322,51 @@
 - 15 g oil (1 tbsp) · 4 garlic cloves · 1 tsp paprika · salt · green onion
 - 60 g grated parmesan
 
+</div>
+<div class="steps" markdown="1">
+
 1. Boil the cassava 25–30 min, until it falls apart. Pull out the woody core. Mash it with the milk, cream cheese and salt.
 2. Poach the chicken in salted water for 15 min, then shred it.
 3. Cook the onion and garlic in the oil, then the tomatoes, paste and paprika, 5 min. Add the chicken and spinach, 3 min.
 4. **Build it straight in the containers:** split the chicken, then the mash on top, then the parmesan. Glass containers can go in the oven at 200 °C for 15 min for a golden top. Optional. Green onion on top.
 
+</div>
+</div>
+
+<a id="r11"></a>
 ### 11. Tallarines verdes con bistec 🇵🇪 ★
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tallarines_verdes.jpg/500px-Tallarines_verdes.jpg" alt="Tallarines verdes con bistec 🇵🇪">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Tallarines_verdes.jpg">Miguel Alan Córdova Silva</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.4 kg top sirloin steaks (~2.5 cm thick)
 - 520 g spaghetti or linguine (dry)
 - **Green sauce:** 100 g basil leaves · 300 g spinach · 1 onion · 2 garlic cloves · 150 g queso fresco · 250 ml evaporated milk 2% (about ⅔ of a can)
 - 15 g oil (1 tbsp) · salt, pepper
+
+</div>
+<div class="steps" markdown="1">
 
 1. Cook the onion and garlic in half the oil, 5 min. Blanch the spinach and basil for 30 s. Blend all of it with the queso fresco and evaporated milk until smooth.
 2. Cook the pasta and toss it in the sauce.
 3. Season the steaks. Sear in the rest of the oil, 3–4 min a side, **to medium**: they cook more when reheated. Rest 5 min, then slice.
 4. Split the pasta, with the steak on top.
 
+</div>
+</div>
+
+<a id="r12"></a>
 ### 12. Shrimp poke bowl — eaten cold
+
+<img class="dish" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Shrimp_poke_bowl_at_Treffi_Verkkosaari.jpg/500px-Shrimp_poke_bowl_at_Treffi_Verkkosaari.jpg" alt="Shrimp poke bowl — eaten cold">
+<p class="credit">The traditional dish (ours is the meal-prep version). Photo: <a href="https://commons.wikimedia.org/wiki/File:Shrimp_poke_bowl_at_Treffi_Verkkosaari.jpg">JIP</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons</p>
+
+<div class="recipe" markdown="1">
+<div class="ing" markdown="1">
+
 - 1.5 kg raw shrimp, peeled and deveined, **thawed weight** (frozen is fine: thaw overnight in the fridge)
 - 520 g sushi rice (short grain, ≈ 2¾ cups dry). It stays soft when cold, long-grain rice goes hard
 - 400 g shelled edamame (frozen)
@@ -204,11 +375,17 @@
 - **Poke sauce:** 100 ml soy sauce · 60 ml rice vinegar · 20 g sesame oil (1½ tbsp) · 20 g honey (1 tbsp) · juice of 1 lime · 1 tsp grated ginger
 - **Spicy mayo:** 80 g light mayo + 30 g sriracha
 
+</div>
+<div class="steps" markdown="1">
+
 1. Cook the rice. Stir 2 tbsp of the rice vinegar (taken from the sauce amount) into it while hot. Spread it on a sheet pan and get it into the fridge within 1 h.
 2. Shrimp: **in 3 batches of ~500 g**, simmer in salted water (heat stays on) for 2–3 min, until opaque all the way through. Cut the thickest one open to check, because pink outside isn't enough. Drain each batch straight into **ice water**. Cook the edamame 4 min, drain and cool.
 3. Whisk the poke sauce. Mix the spicy mayo.
 4. Build the bowls: rice, then shrimp, edamame, mango and vegetables in sections, sesame seeds and green onion on top.
 5. Pack the sauces separately: **poke sauce 2 tbsp per big, 1½ tbsp per small; spicy mayo 1 tbsp per big, 2 tsp per small.** Never microwave this one.
+
+</div>
+</div>
 
 ---
 
