@@ -72,7 +72,7 @@
 
 *Whey max 2 scoops a day, so oats + shake is the limit.*
 
-### If the weight stalls — checked every 4 weeks
+### If the weight stalls — checked every 5 weeks, at the end of each shift cycle
 
 Compare the 7-day average weight with the 7-day average from 4 weeks earlier, and divide the difference by 4.
 
