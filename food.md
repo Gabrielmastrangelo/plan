@@ -414,6 +414,32 @@ p.credit{font-size:.7em;color:#888;margin:.2em 0 1em}
 
 ---
 
+<a id="tired"></a>
+## Tired nights — canned fish, almost no cooking
+
+**For when there are no containers left, or nobody can face cooking.** One of these replaces **one container**: it's a meal, not extra food. Everything is in the cupboard, so there's no shopping on the day. Most have **more protein than a container**, which is fine.
+
+**Cans:** a tuna can = **120 g drained** (light or skipjack, in water) · a sardine can = **~85 g drained** (in olive oil, drained) · a salmon can = **213 g, ~180 g drained** (pink or sockeye). Rice pouch = 250 g cooked microwave rice.
+
+| # | Meal | Gabe | Mara | Time |
+|---|---|---|---|---|
+| T1 | **Tuna rice bowl**: edamame, soy sauce, sriracha mayo | 2 cans tuna · 1 rice pouch · 60 g edamame · 2 tsp light mayo · 1 tsp sriracha · 1 tbsp soy · **≈ 775 kcal · 77 g** | 1 can · ½ pouch · 60 g edamame · 2 tsp mayo · splash of soy · **≈ 440 · 43 g** | 5 min |
+| T2 | **Tuna & white bean salad**: tomato, cucumber, red onion, lemon, olive oil | 2 cans tuna · 1 can white beans (drained) · 1 tomato · ½ cucumber · ¼ red onion · 1 tbsp olive oil · lemon · **≈ 755 · 82 g** | 1 can · ½ can beans · the same veg as Gabe · 1 tsp oil · 1 slice whole-grain bread · **≈ 465 · 47 g** | 10 min |
+| T3 | **Sardines on toast**: tomato, cucumber, lemon, boiled eggs (boil a few on cook day; they keep 4 days) | 2 cans sardines · 2 slices whole-grain bread · 2 boiled eggs · tomato, cucumber · **≈ 740 · 67 g** | 1 can · 1 slice · 2 boiled eggs · tomato, cucumber · **≈ 455 · 40 g** | 5 min |
+| T4 | **Pantry tuna pasta**: crushed tomatoes, garlic, capers, spinach | 100 g pasta (dry) · 2 cans tuna · 200 g crushed tomatoes · 80 g frozen spinach · 1 tsp oil · 1 garlic clove, capers · **≈ 770 · 80 g** | 60 g pasta · 1 can · 150 g tomatoes · 50 g spinach · 1 tsp oil · **≈ 460 · 43 g** | 15 min, one pan |
+| T5 | **Lazy salmon poke**: cucumber, edamame, soy, sesame | 1 can salmon · 1 rice pouch · 60 g edamame · ½ cucumber · 1 tbsp soy · 1 tsp sesame seeds · **≈ 760 · 59 g** | ½ can · ½ pouch · 60 g edamame · cucumber, soy, sesame · **≈ 425 · 34 g** | 5 min |
+
+**T4 for both:** boil 160 g pasta. In a pan, warm 2 tsp oil + 2 garlic cloves, add 350 g crushed tomatoes and 130 g frozen spinach, 5 min. Stir in 3 cans of tuna and a spoon of capers, then the drained pasta. Split ⅝ / ⅜.
+
+- **Which fish:** **skipjack** tuna is lowest in mercury (some "light" cans mix in yellowfin, so check the label), so several times a week is fine. **Albacore ("white") tuna, once a week at most.** Sardines and salmon are low in mercury and high in omega-3. **If either of you is pregnant or trying:** fish 2–3 times a week in total, and no albacore.
+- **Iron (Mara):** sardines and beans have the most. Tuna has little. Add lemon or tomato, and the no-coffee-near-meals rule still applies.
+- **Salt:** canned fish is already salty. Rinse the beans and don't add more salt.
+- **Swapping in while there are containers in the fridge?** That container is now a day older, and it still has to be eaten by day 4.
+- **Half a can or pouch left over?** Into a covered container in the fridge, and eat it within 2 days.
+- **Keep in the cupboard:** 9 cans tuna · 6 sardines · 3 salmon · 2 cans white beans · 6 rice pouches · capers. That's about 3 tired nights for both. Restock on the big trip.
+
+---
+
 ## Backups — if a recipe gets crossed out
 
 Tuna & chickpea pasta salad · Korean beef bowl · picadinho · frango com quiabo · arroz con pollo · tacu tacu. Ask for the recipe, sized to the same 4 big + 4 small.
@@ -436,6 +462,7 @@ Tuna & chickpea pasta salad · Korean beef bowl · picadinho · frango com quiab
 **Dry and canned:** rice · sushi rice · pasta · rolled oats · granola · red lentils · canned black, kidney and canary beans · crushed tomatoes · tomato paste · stock · evaporated milk 2%  
 **Sauces and oils:** oil · sesame oil · soy sauce · oyster sauce · rice vinegar · red wine vinegar · honey · light mayo · sriracha · Dijon · ketchup · ají amarillo paste · ají panca paste · peanut butter  
 **Spices:** salt · black pepper · cumin · chili powder · paprika · smoked paprika · turmeric · oregano · Italian herbs · cinnamon · bay leaves · sesame seeds  
+**Canned fish (tired nights):** skipjack tuna in water ×9 · sardines in olive oil ×6 · salmon ×3 · white beans ×2 · microwave rice pouches ×6 · capers  
 **Keeps for weeks:** onions · red onions · garlic · potatoes · parmesan · almonds · whey · coffee · sugar
 
 ### Every 8 days — the main shop

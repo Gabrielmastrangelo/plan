@@ -53,6 +53,9 @@
   <h2>Or single recipes</h2>
   <div class="row recipes" id="recipes"></div>
 
+  <h2>Breakfast &amp; tired nights</h2>
+  <div class="row recipes" id="extras"></div>
+
   <label class="toggle"><input type="checkbox" id="staples"> Add the main-shop staples (breakfasts &amp; snacks)</label>
 
   <p class="summary" id="summary"></p>
@@ -240,6 +243,60 @@ const RECIPES = {
     ["sriracha", 30, "g", "pantry"],
     ["sesame seeds", 20, "g", "pantry"],
   ]},
+  // ---- extras (13+): not part of the cook pairs. Copied from FOOD.md "Overnight oats" and "Tired nights".
+  //      Oats = 8 jars (4 Gabe + 4 Mara). Each tired-night meal = 1 dinner for both (Gabe + Mara sizes).
+  13: {name: "Overnight oats (8 jars)", extra: true, items: [
+    ["rolled oats", 460, "g", "pantry"],
+    ["whey", 200, "g", "pantry", "4 scoops + 80 g"],
+    ["Greek yogurt 0%", 1080, "g", "dairy"],
+    ["milk 2%", 1000, "ml", "dairy"],
+    ["frozen berries", 640, "g", "frozen"],
+    ["honey", 80, "g", "pantry"],
+    ["cinnamon", null, "", "pantry"],
+  ]},
+  14: {name: "T1 Tuna rice bowl", extra: true, items: [
+    ["canned tuna (skipjack)", 3, "cans", "meat"],
+    ["microwave rice pouches", 1.5, "", "pantry"],
+    ["frozen edamame", 120, "g", "frozen", "shelled"],
+    ["light mayo", 20, "g", "pantry"],
+    ["sriracha", null, "", "pantry"],
+    ["soy sauce", 25, "ml", "pantry"],
+  ]},
+  15: {name: "T2 Tuna & white bean salad", extra: true, items: [
+    ["canned tuna (skipjack)", 3, "cans", "meat"],
+    ["white beans", 1.5, "cans", "pantry"],
+    ["tomatoes", 2, "", "produce"],
+    ["cucumber", 1, "", "produce"],
+    ["red onions", 0.5, "", "pantry"],
+    ["lemons", 1, "", "produce"],
+    ["whole-grain bread", 1, "slice", "produce"],
+    ["oil", 18, "g", "pantry"],
+  ]},
+  16: {name: "T3 Sardines on toast", extra: true, items: [
+    ["canned sardines", 3, "cans", "meat", "in olive oil"],
+    ["whole-grain bread", 3, "slice", "produce"],
+    ["eggs", 4, "", "dairy"],
+    ["tomatoes", 2, "", "produce"],
+    ["cucumber", 1, "", "produce"],
+    ["lemons", 1, "", "produce"],
+  ]},
+  17: {name: "T4 Pantry tuna pasta", extra: true, items: [
+    ["canned tuna (skipjack)", 3, "cans", "meat"],
+    ["pasta", 160, "g", "pantry"],
+    ["crushed tomatoes", 350, "g", "pantry"],
+    ["frozen spinach", 130, "g", "frozen"],
+    ["oil", 10, "g", "pantry"],
+    ["garlic", 2, "cloves", "pantry"],
+    ["capers", null, "", "pantry"],
+  ]},
+  18: {name: "T5 Lazy salmon poke", extra: true, items: [
+    ["canned salmon (213 g)", 1.5, "cans", "meat"],
+    ["microwave rice pouches", 1.5, "", "pantry"],
+    ["frozen edamame", 120, "g", "frozen", "shelled"],
+    ["cucumber", 1, "", "produce"],
+    ["soy sauce", 25, "ml", "pantry"],
+    ["sesame seeds", 5, "g", "pantry"],
+  ]},
 };
 const PAIRS = {A:[3,1], B:[4,5], C:[9,7], D:[11,8], E:[2,10], F:[6,12]};
 // The every-8-days main shop (breakfasts & snacks). Amounts live in MEALS.md.
@@ -308,7 +365,7 @@ function qtyText(it){
 
 // ---- render ----
 function render(){
-  $("pairs").innerHTML = ""; $("recipes").innerHTML = "";
+  $("pairs").innerHTML = ""; $("recipes").innerHTML = ""; $("extras").innerHTML = "";
   for (const [p, rs] of Object.entries(PAIRS)) {
     const b = document.createElement("button");
     b.className = "pair" + (rs.every(n => sel.has(n)) ? " on" : "");
@@ -320,15 +377,16 @@ function render(){
   for (const [n, r] of Object.entries(RECIPES)) {
     const b = document.createElement("button");
     b.className = sel.has(+n) ? "on" : "";
-    b.textContent = n + " · " + r.name;
+    b.textContent = r.extra ? r.name : n + " · " + r.name;
     b.onclick = () => { sel.has(+n) ? sel.delete(+n) : sel.add(+n); update(); };
-    $("recipes").append(b);
+    $(r.extra ? "extras" : "recipes").append(b);
   }
   $("staples").checked = staples;
 
   const items = build();
   $("summary").textContent = sel.size
-    ? [...sel].sort((a,b)=>a-b).map(n => n + " " + RECIPES[n].name).join(" · ") + `  (${sel.size * 8} containers)`
+    ? [...sel].sort((a,b)=>a-b).map(n => RECIPES[n].extra ? RECIPES[n].name : n + " " + RECIPES[n].name).join(" · ")
+      + ((c => c ? `  (${c * 8} containers)` : "")([...sel].filter(n => !RECIPES[n].extra).length))
     : "";
   const list = $("list"); list.innerHTML = "";
   if (!items.size) { list.innerHTML = '<p class="empty">Nothing picked yet.</p>'; return; }
