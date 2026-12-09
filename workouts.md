@@ -34,7 +34,7 @@ Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute wa
 | # | Exercise | Sets × reps | Notes |
 |---|---|---|---|
 | 1 | **Barbell back squat** | 3 × 8–10 | **3 s down**, thighs to about parallel. Stop higher if the low back starts to round. Keep **~3 reps in the tank** |
-| 2 | Dumbbell bench press | 3 × 8–12 | |
+| 2 | **Barbell bench press** | 3 × 8–12 | You train alone, so **always in a rack with safety bars**: lying on the bench, set them so the bar just clears your chest (test with the empty bar). No safety bars → dumbbell bench instead. Bar to mid-chest, shoulder blades pinched. Keep **~2 reps in the tank**. Busy gym → dumbbell bench press |
 | 3 | Seated cable row | 3 × 10–12 | Chest up, squeeze the shoulder blades together |
 | 4 | Lat pulldown | 3 × 8–12 | Pull to the upper chest |
 | 5 | Face pull | 2 × 15 | Rope to the forehead, elbows high. **The posture one** |
@@ -56,9 +56,9 @@ Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute wa
 ## Busy gym
 
 **Pair to save time.** Do one set of the first exercise, rest ~60 s, do one set of the second, rest ~60 s, and repeat.
-Pair only when both stations are free and close together. In Hevy: **⋯ → Add To Superset**. Never pair the squat or the hip thrust. They get full rest.
+Pair only when both stations are free and close together. In Hevy: **⋯ → Add To Superset**. Never pair the squat, the barbell bench or the hip thrust. They get full rest, and if you leave a rack between sets someone takes it.
 
-- **A:** dumbbell bench ↔ seated cable row · lat pulldown ↔ face pull
+- **A:** dumbbell bench (when you're doing it instead of the barbell) ↔ seated cable row · lat pulldown ↔ face pull
 - **B:** incline press ↔ one-arm row
 
 **Something taken?** Ask *"how many sets left?"* or *"mind if I work in?"* (take turns on it).
@@ -68,7 +68,8 @@ When Hevy asks at the end whether to **update the routine**, say **no**, or the 
 | If this is taken | Do this instead |
 |---|---|
 | Squat rack | Goblet squat to a box (dumbbell at the chest, box at knee height) |
-| Bench (flat or incline) | Machine chest press |
+| Barbell bench (rack taken) | Dumbbell bench press. No bench free either → machine chest press |
+| Incline bench | Machine chest press |
 | Seated cable row | Chest-supported dumbbell row on an incline bench |
 | Lat pulldown | Assisted pull-up machine, or one-arm cable pulldown kneeling |
 | Face pull / Pallof press cable | Same exercise with a band |
