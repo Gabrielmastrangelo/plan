@@ -73,8 +73,8 @@ Never judge a single day's weight. It's mostly water.
 
 ## To do
 
-- [ ] **Set up Hevy** with routines **A** and **B** from [Workouts](workouts.md) (delete the old 5)
-- [ ] **Book the physio** (squat and hinge check) — Lift Clinic, Knight St & King Edward
+- [x] **Set up Hevy** with routines **A** and **B** from [Workouts](workouts.md) (done Dec 9, includes the single-leg RDL / split squat update)
+- [ ] **Book the physio** (check the squat, the single-leg RDL and the hinge) — Lift Clinic, Knight St & King Edward
 - [ ] First shared cook day: pair **A** from [Food](food.md)
 - [ ] Blood-pressure reading at a pharmacy machine (BMI + apnea; still never done)
 - [ ] Measure waist at the navel, once a month
