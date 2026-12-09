@@ -1,4 +1,4 @@
-# WORKOUTS — strength 3× a week, walk every day
+# Workouts — strength 3× a week, walk every day
 
 **The week:** 3 gym sessions, alternating **A → B → A**, then **B → A → B** the next week.  
 Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute walk every day.**
@@ -50,6 +50,33 @@ Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute wa
 | 4 | **45° back extension** | 2 × 10–12 | Bodyweight first. Hinge at the hips and finish with the glutes, not by arching |
 | 5 | Face pull | 2 × 15 | |
 | 6 | Pallof press | 2 × 10 each side | Cable at chest height, press out, resist the twist |
+
+---
+
+## Busy gym
+
+**Pair to save time.** Do one set of the first exercise, rest ~60 s, do one set of the second, rest ~60 s, and repeat.
+Pair only when both stations are free and close together. In Hevy: **⋯ → Add To Superset**. Never pair the squat or the hip thrust. They get full rest.
+
+- **A:** dumbbell bench ↔ seated cable row · lat pulldown ↔ face pull
+- **B:** incline press ↔ one-arm row
+
+**Something taken?** Ask *"how many sets left?"* or *"mind if I work in?"* (take turns on it).
+If you'd wait more than ~5 min, swap. In Hevy: **⋯ → Replace Exercise**, so the swap's weights are logged separately.
+When Hevy asks at the end whether to **update the routine**, say **no**, or the swap becomes permanent.
+
+| If this is taken | Do this instead |
+|---|---|
+| Squat rack | Goblet squat to a box (dumbbell at the chest, box at knee height) |
+| Bench (flat or incline) | Machine chest press |
+| Seated cable row | Chest-supported dumbbell row on an incline bench |
+| Lat pulldown | Assisted pull-up machine, or one-arm cable pulldown kneeling |
+| Face pull / Pallof press cable | Same exercise with a band |
+| Hip thrust | Glute bridge on the floor, dumbbell on the hips |
+| Bench for the one-arm row | One-arm cable row, or a row machine |
+| Back extension bench | Leg curl |
+
+**Not swaps:** leg press and hack squat, even when they're free.
 
 ---
 

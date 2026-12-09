@@ -1,4 +1,4 @@
-# FOOD — the shared recipes
+# Food — the shared recipes
 
 <style>
 .recipe{display:flex;flex-wrap:wrap;gap:0 2em}

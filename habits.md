@@ -1,6 +1,6 @@
-# HABITS — how to actually stick to the plan
+# Habits — how to actually stick to the plan
 
-*From* Atomic Habits *by James Clear. The plan in MEALS, FOOD and WORKOUTS is the **what**. This page is the **how**: you follow through on it by setting up the right system, not by relying on willpower.*
+*From* Atomic Habits *by James Clear. The plan in [Meals](meals.md), [Food](food.md) and [Workouts](workouts.md) is the **what**. This page is the **how**: you follow through on it by setting up the right system, not by relying on willpower.*
 
 ---
 
@@ -65,7 +65,7 @@
 1. **Never miss twice.** One off-plan day or one skipped session is fine. The next one is non-negotiable.
 2. **The minimum viable day:** on a wrecked day, still **step on the scale, log it, and walk 15 min**. That keeps the chain and the identity alive.
 3. **Log the bad days too.** The "what was it?" note shows which cues break you, so you can fix the environment rather than blame yourself.
-4. **The restart rule:** after any gap, there's no fresh start and no new plan. **Next morning:** scale, log, breakfast from MEALS. That's the whole restart.
+4. **The restart rule:** after any gap, there's no fresh start and no new plan. **Next morning:** scale, log, breakfast from [Meals](meals.md). That's the whole restart.
 5. **Danger zones:** switching between shift blocks, the recovery day after nights, travel, and drinks out. Decide the minimum for each in advance.
 
 ### 5. Review: at every check-in

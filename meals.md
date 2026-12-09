@@ -1,12 +1,12 @@
-# MEALS — when to eat, what to eat
+# Meals — when to eat, what to eat
 
-**Two plans, one kitchen.** Lunch and dinner are the same pot for both of you ([Food](food.md)). The **big plan** eats the big containers, and the **small plan** eats the small ones. Breakfast and snacks are different for each plan, and they're all listed below.
+**Two plans, one kitchen.** Lunch and dinner are the same pot for both of us ([Food](food.md)). **Gabe** eats the big containers and **Mara** the small ones. Breakfast and snacks are different for each, and they're all listed below.
 
 **The rule for both:** anything unplanned adds to the day. It never replaces a meal.
 
 ---
 
-## 🔵 Big plan — 2600 kcal · ~200 g protein
+## 🔵 Gabe — 2600 kcal · ~200 g protein
 
 **The same 4 meals every day. Only the clock moves with the shift.**
 
@@ -86,7 +86,7 @@ Never judge a single day. It's mostly water.
 
 ---
 
-## 🟢 Small plan — ~1,300 kcal · ~100–115 g protein
+## 🟢 Mara — ~1,300 kcal · ~100–115 g protein
 
 **3 meals, plus a snack only if hungry.**
 
@@ -95,7 +95,7 @@ Never judge a single day. It's mostly water.
 | **Breakfast** | **~09:00** at work: **Oats** jar or **Egg muffin pack** (packed) | **~09:30**: **Bread with coffee** |
 | **Lunch** | **12:30**: small container (office fridge) | **13:00**: small container |
 | *Snack* | *~16:00, only if hungry* | *~16:00, only if hungry* |
-| **Dinner** | **19:30**: small container. On night-shift weeks, the same, just alone | **19:30** |
+| **Dinner** | **19:30**: small container. Same on Gabe's night-shift weeks, just on your own | **19:30** |
 
 - **Coffee and tea:** with breakfast, or mid-afternoon (~15:00). **Never within an hour of lunch or dinner.**
 - **No milk or yogurt with lunch or dinner.** Keep dairy to breakfast and the snack.
