@@ -67,6 +67,7 @@ That means the next dumbbell, the next pin, or +5 lb total on a bar.
 - **Back squat — slower than the rule above, on purpose:** start with the **empty bar (45 lb)**. Add **+5 lb total at most once a week**, and only when **all 3 sets of 10** had ~3 reps left and the back was 🟢 all week. It stays at 8–10 reps with the 3 s lowering. Get the physio to check it when you can.
 - **Missed 2+ weeks?** Restart at ~70% of your last weights and build back up.
 - Log everything in **Hevy** (routines "A" and "B"). It shows last time's weights at the rack.
+- **Not sure how an exercise goes?** Tap its name in Hevy to see a short demo video.
 
 ---
 
