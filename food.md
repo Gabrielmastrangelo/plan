@@ -218,7 +218,7 @@ Tuna & chickpea pasta salad · Korean beef bowl · picadinho · frango com quiab
 
 ## Groceries
 
-**Meat is bought fresh for each cook**, so nothing has to thaw. The freezer only holds frozen veg, berries and shrimp.
+**Meat is bought fresh for each cook**, so only the shrimp ever needs thawing. The freezer only holds frozen veg, berries and shrimp.
 
 | Day | What |
 |---|---|
@@ -250,6 +250,6 @@ Tuna & chickpea pasta salad · Korean beef bowl · picadinho · frango com quiab
 | **C** | 1.4 kg stewing beef · 1.7 kg chicken thighs | 3 bunches cilantro · 300 g tomatoes · 300 g cucumber · 2 jalapeños · 4 limes · queso fresco |
 | **D** | 1.4 kg top sirloin · 1.6 kg chicken breast | 100 g basil · 300 g fresh spinach (or 120 g frozen) · 500 g mushrooms · queso fresco · 10% cream |
 | **E** | 1.35 kg ground turkey · 1.5 kg chicken breast | 3 bell peppers · 3 tomatoes · 200 g spinach · green onions · 1.3 kg frozen cassava · light cream cheese |
-| **F** | 1.3 kg ground turkey · 1.5 kg frozen shrimp | 300 g mushrooms · 2 mangoes · 400 g cucumber · red cabbage · green onions · 1 lime |
+| **F** | 1.3 kg ground turkey · 1.5 kg frozen shrimp (buy it at the main shop 4 days earlier, thaw it in the fridge the night before) | 300 g mushrooms · 2 mangoes · 400 g cucumber · red cabbage · green onions · 1 lime |
 
 *The macros are estimates from standard nutrition data, good to about ±10%. The scale and the regular weight check are what actually set the calories.*
