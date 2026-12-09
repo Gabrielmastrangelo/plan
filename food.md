@@ -485,4 +485,35 @@ Tuna & chickpea pasta salad · Korean beef bowl · picadinho · frango com quiab
 | **E** | 1.35 kg ground turkey · 1.5 kg chicken breast | 3 bell peppers · 3 tomatoes · 200 g spinach · green onions · 1.3 kg frozen cassava · light cream cheese |
 | **F** | 1.3 kg ground turkey · 1.5 kg frozen shrimp (buy it at the main shop 4 days earlier, thaw it in the fridge the night before) | 300 g mushrooms · 2 mangoes · 400 g cucumber · red cabbage · green onions · 1 lime |
 
+### Where to shop (Metrotown)
+
+| Where | For |
+|---|---|
+| **Superstore**, Metropolis | The 8-day main shop. **PC Express** (order online, pick up) makes the day-4 top-up a 10-min stop during a work block |
+| **T&T**, Metropolis | Produce, herbs, green onions, cabbage, mushrooms, mango, ginger. Often cheaper and fresher than Superstore |
+| **Small produce shops on Kingsway** | Fruit and veg, usually the cheapest |
+| **Costco Burnaby** (Still Creek) | The 24-day big trip. Also big bags of carrots, apples, mandarins, and vacuum-packed meat |
+
+**Fruit:** best value and quality at **T&T and the independent produce shops**. Costco for the fruit that keeps, in bulk (apples, mandarins). Buy what's in season: **winter** = apples, pears, mandarins, oranges, kiwi; **summer** = BC berries, cherries, peaches (farmers markets are good then).
+
+### What keeps, and what doesn't
+
+**The day-4 top-up exists because of the meat**: raw chicken and ground meat keep only 1–2 days in the fridge, steak 3–5. **Vacuum-packed** meat (Costco, butcher counter) usually keeps about a week. **Go by the date on the package.** If pair 2's meat is vacuum-packed and in date, buy it at the main shop and skip the top-up.
+
+**Keeps 2+ weeks in the fridge, so buy it at the main shop:** carrots · cabbage · celery (wrapped in foil) · ginger · apples (1–2 months) · oranges and mandarins · limes and lemons (in a bag) · firm kiwis and pears. **Pantry:** onions · garlic · potatoes.  
+**About 1–2 weeks:** bell peppers · green onions (standing in a jar of water) · cucumber (~1 week).  
+**Under a week:** ripe tomatoes (3–7 days on the counter, so buy them firm).
+
+**Doesn't keep, so buy it at the top-up or swap it:**
+
+| Item | Lasts | Swap |
+|---|---|---|
+| Fresh spinach (D, E, egg muffins) | 3–5 days | Frozen spinach, thawed and squeezed dry |
+| Cilantro (B, C) | ~1 week | Keep it standing in water in the fridge |
+| Basil (D) | 3–5 days, out of the fridge | Buy it at the top-up (D is cooked on day 4), or use the paste in a tube |
+| Mushrooms (D, F) | ~1 week | Keep in a paper bag. Buy them at the top-up for pair 2 |
+| Mango (F) | depends how ripe | Buy them at the top-up (F is cooked on day 4) |
+| Berries | 2–5 days | Frozen berries (already the plan) |
+| Bananas | 3–5 days ripe, about a week from green | Buy some green and some yellow, at the main shop **and** the top-up, so they last the 8 days |
+
 *The macros are estimates from standard nutrition data, good to about ±10%. The scale and the regular weight check are what actually set the calories.*

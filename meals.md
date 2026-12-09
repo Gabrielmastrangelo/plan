@@ -137,6 +137,33 @@ Weigh once a week, same weekday, in the morning before food. Every 4 weeks, aver
 
 ---
 
+## Snacks at home — the Costco run
+
+The planned snacks above come first. Everything here is for **real hunger outside the plan**, and it still **adds to the day**.
+
+**Stock the planned snacks** (cheapest at Costco): Greek yogurt 0% (big tubs) · milk 2% · eggs + carton egg whites · oranges · bananas · tomatoes · fior di latte or burrata · whey · whole almonds · peanut butter · granola · honey.  
+**Not frozen bags:** the freezer is small, so berries and edamame stay in the normal 8-day shop ([Food](food.md)).
+
+**Low-calorie extras: grab these first when hungry**
+
+| Snack | ≈ kcal |
+|---|---|
+| Mini cucumbers, snap peas, baby carrots, cherry tomatoes | 20–40 a handful |
+| Roasted seaweed snack | ~30 per small 5 g pack · ~80–100 per big Kirkland pack (17 g). Check the label |
+| Apple | ~95 |
+| Edamame in the pod (from the 8-day frozen bag, steamed), 1 cup of pods | ~110 · 9 g protein |
+| Hummus single cup, **with veg** (not chips) | ~150 a cup |
+
+**Looks healthy, easy to overeat. Skip it, or treat it as a planned treat**
+
+- **Trail mix, mixed nuts, dried mango:** two handfuls is 500+ kcal.
+- **Protein bars:** 190–250 kcal each. **Mara only:** one can **replace** her snack, but never goes on top of it. For Gabe a bar is too small to replace his ~490 kcal snack.
+- **Granola:** only measured into the yogurt bowl. Never eat it from the bag.
+- **Veggie straws, popcorn tubs, "keto" snacks.**
+- **Beef jerky:** decent protein, but very salty and pricey. Okay now and then on night shifts.
+
+---
+
 ## Eating out
 
 A protein + vegetables + one starch. No bread basket, no appetizer. Don't skip a meal to make up for it.
