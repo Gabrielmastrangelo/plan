@@ -14,7 +14,7 @@
 |---|---|---|
 | **Breakfast** | Oats **or** Egg plate | 630 · 50 g |
 | **Lunch** | 1 **big** container | 750 · 60 g |
-| **Snack** | Shake **or** Yogurt bowl | 490 · 39 g |
+| **Snack** | Shake **or** Yogurt bowl (Caprese plate now and then) | 490 · 39 g |
 | **Dinner** | 1 **big** container | 750 · 60 g |
 
 ### ☀️ Day shift (06:00–18:00)
@@ -69,6 +69,9 @@
 **Yogurt bowl** **≈ 500 kcal · 38 g**  
 300 g Greek yogurt 0% · 35 g granola · 100 g berries · 10 g honey (½ tbsp) · 15 g almonds (~12).
 
+**Caprese plate** *(a treat option, a few times a week at most)* **≈ 480 kcal · 27 g**  
+1 ball fior di latte (125 g) · 1–2 tomatoes · 1 tsp olive oil (measured) · salt · 1 slice whole-grain bread. Burrata instead: same plate, but **half a ball** (it's fattier with less protein).
+
 *Whey max 2 scoops a day, so oats + shake is the limit.*
 
 ### If the weight stalls — checked every 5 weeks, at the end of each shift cycle
@@ -120,6 +123,7 @@ Never judge a single day. It's mostly water.
 
 - **Yogurt bowl:** 200 g Greek yogurt 0% · 80 g berries · 10 g honey. **≈ 190 kcal · 21 g**
 - **Orange + 2 hard-boiled eggs.** **≈ 205 kcal · 14 g**
+- **Mini caprese** *(now and then)*: 60 g fior di latte or burrata · 1 tomato · 1 tsp olive oil (measured) · salt. **≈ 210 kcal · 11 g** (less protein with burrata). Eat it as the snack, not with lunch or dinner.
 
 ### If the weight stalls — checked every 4 weeks
 
