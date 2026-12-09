@@ -3,7 +3,7 @@
 **The week:** 3 gym sessions, alternating **A → B → A**, then **B → A → B** the next week.  
 Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute walk every day.**
 
-**Built for the low back and posture.** The squat and hinge use back-friendly versions with no bar on the spine and nothing pulled from the floor. Rows and pulldowns are normal back training. There are more pulls than presses, to bring the shoulders back.
+**Built for the low back and posture.** The squat is a barbell back squat, built back up slowly from the empty bar. The hinge uses back-friendly versions with nothing pulled from the floor. Rows and pulldowns are normal back training. There are more pulls than presses, to bring the shoulders back.
 
 ---
 
@@ -33,7 +33,7 @@ Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute wa
 
 | # | Exercise | Sets × reps | Notes |
 |---|---|---|---|
-| 1 | **Goblet squat to a box** | 3 × 8–10 | Dumbbell at the chest. **3 s down**, touch the box, stand. Box at about knee height |
+| 1 | **Barbell back squat** | 3 × 8–10 | **3 s down**, thighs to about parallel. Stop higher if the low back starts to round. Keep **~3 reps in the tank** |
 | 2 | Dumbbell bench press | 3 × 8–12 | |
 | 3 | Seated cable row | 3 × 10–12 | Chest up, squeeze the shoulder blades together |
 | 4 | Lat pulldown | 3 × 8–12 | Pull to the upper chest |
@@ -60,11 +60,11 @@ Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute wa
 **When every set hits the top of the range with ~2 reps still in the tank → go up the smallest step next time.**  
 That means the next dumbbell, the next pin, or +5 lb total on a bar.
 
-- **Squat, hip thrust, back extension:** go up **at most once a week**, even if it feels easy.
+- **Hip thrust, back extension:** go up **at most once a week**, even if it feels easy.
   Tendons and the back adapt slower than muscle does, and going up too fast is the classic way
   a back flares up.
 - **Back extension:** add a plate (held at the chest) only after 4 pain-free weeks at bodyweight.
-- **Goblet squat outgrows the heaviest dumbbell?** Go up to 12–15 reps with it, then move to a **belt squat** if the gym has one.
+- **Back squat — slower than the rule above, on purpose:** start with the **empty bar (45 lb)**. Add **+5 lb total at most once a week**, and only when **all 3 sets of 10** had ~3 reps left and the back was 🟢 all week. It stays at 8–10 reps with the 3 s lowering. Get the physio to check it when you can.
 - **Missed 2+ weeks?** Restart at ~70% of your last weights and build back up.
 - Log everything in **Hevy** (routines "A" and "B"). It shows last time's weights at the rack.
 
@@ -77,12 +77,12 @@ That means the next dumbbell, the next pin, or +5 lb total on a bar.
 | 🟢 | Back ≤ 3/10 during a set, fine next morning | Carry on |
 | 🟡 | Back **> 3/10 during a set** | Stop that exercise for today. Finish the rest |
 | 🟡 | Back **worse next morning** than usual | That exercise drops ~20% next session |
-| 🔴 | The **same exercise goes yellow twice** | Swap it for good: goblet squat → **higher box** · hip thrust → **glute bridge on the floor** · back extension → **leg curl** |
+| 🔴 | The **same exercise goes yellow twice** | Swap it for good: back squat → **goblet squat to a box** (dumbbell at the chest, box at knee height) · hip thrust → **glute bridge on the floor** · back extension → **leg curl** |
 
 Muscle soreness doesn't count. This is only about the back itself.
 
-**Not in this plan:** barbell back squat, deadlift (from the floor or blocks), leg press and hack
-squat (knees, and they don't fit a tall frame). The barbell lifts only come back after **~12 weeks with no yellow
+**Not in this plan:** deadlift (from the floor or blocks), leg press and hack squat (knees, and
+they don't fit a tall frame). The deadlift only comes back after **~12 weeks with no yellow
 flags and a physio check of the hinge**.
 
 **Daily habits for the back:** get up every 30–45 min on a shift · no heavy bending in the first
