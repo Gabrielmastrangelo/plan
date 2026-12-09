@@ -6,11 +6,11 @@
 1. **Cook 1 pair (2 recipes) every 4 days.** That gives 16 containers, which is 4 days of lunch and dinner for both of you.
 2. **Go down the pairs in order** (A, B, … F, then start again). There's nothing to choose.
 3. **Split by weight.** Weigh the pot, then **big = pot ÷ 6.4** and **small = big × 0.6**. For bowls with separate parts (rice + main), do it for each part. Write the two numbers on tape and stick it on the pot. No weighing at mealtime.
-4. **Get them into the fridge within 1 h. Fridge = 3 days**, so freeze whatever's for day 4 and later. Thaw frozen ones overnight in the fridge. Reheat until steaming hot all the way through. At work, the containers go in the office fridge or a bag with an ice pack.
-5. **Before a 7-day work block:** on the last off day, cook 2 pairs. Keep 3 days in the fridge and freeze the rest. If they don't fit in the freezer, cook 1 pair then and 1 pair on day 4. **If pair F is one of the two**, cook it first and eat the poke in days 1–3. It can't be frozen.
-6. **Never freeze #12 or the raw salad and sauce of #7.** Eat #12 first. If #7 is in the frozen half, freeze only the chicken and rice and make the salad and ají verde fresh the night before you eat them.
+4. **Everything goes in the fridge within 1 h. Fridge = 4 days:** cook day is day 0, and the containers are eaten on days 1–4. **Check your fridge fits 16 containers plus the week's dairy.** The fridge must be 4 °C or colder (keep a thermometer in it). **Eat #7 and #12 in days 1–2.** Reheat until steaming hot all the way through. At work, the containers go in the office fridge or a bag with an ice pack.
+5. **During a 7-day work block:** cook 1 pair the day before it starts and 1 pair on day 4. The freezer is too small to cook ahead.
+6. **The freezer only holds frozen veg, berries and shrimp.** Meat is bought fresh for each cook, and cooked food isn't frozen.
 7. **Measure the oil.** It's the one thing that quietly adds 200+ kcal.
-8. **Gear:** an 8 L pot, a second large pot (or a rice cooker for the rice), a big frying pan or wok, 2 sheet pans. Each pot holds a lot.
+8. **Gear:** an 8 L pot, a second large pot (or a rice cooker for the rice), a big frying pan or wok, 2 sheet pans. Each pot holds a lot. **Containers:** big ≈ 1 L, small ≈ 700 ml, both rectangular with the same footprint so they stack. Microwave-safe.
 
 > Weights are **raw / dry** (rice and pasta weighed before cooking). ★ = most iron (red meat or beans, plus vitamin C).
 
@@ -216,12 +216,40 @@
 
 Tuna & chickpea pasta salad · Korean beef bowl · picadinho · frango com quiabo · arroz con pollo · tacu tacu. Ask for the recipe, sized to the same 4 big + 4 small.
 
-## Shopping staples (Costco + top-up)
+## Groceries
 
-**Protein:** chicken thighs + breast · extra-lean ground turkey and ground beef · top sirloin · lean stewing beef · raw shrimp (frozen) · eggs + carton egg whites · Greek yogurt 0% · whey  
-**Carbs:** rice · sushi rice · pasta · rolled oats · potatoes · frozen cassava · whole-grain bread · canned black, kidney, canary beans · frozen edamame · red lentils  
-**Veg/fruit:** frozen peas, spinach, berries · onions · red onions · peppers · carrots · cucumbers · tomatoes · couve (collards) · mushrooms · red cabbage · mango · cilantro · basil · jalapeños · limes · lemons · oranges · bananas  
-**Latin aisle:** ají amarillo paste · ají panca paste · queso fresco · evaporated milk 2%  
-**Pantry:** oil · honey · garlic · fresh ginger · green onions · sesame oil · soy sauce · oyster sauce · rice vinegar · light mayo · sriracha · sesame seeds · Dijon · ketchup · tomato paste · crushed tomatoes · stock · 10% cream · light cream cheese · spices · feta · parmesan · cumin · turmeric
+**Meat is bought fresh for each cook**, so nothing has to thaw. The freezer only holds frozen veg, berries and shrimp.
+
+| Day | What |
+|---|---|
+| **Day 0** | **Main shop** (incl. pair 1's meat and fresh things), then cook pair 1. Eaten days 1–4 |
+| **Day 4** | **Top-up** (pair 2's meat and fresh things), then cook pair 2. Eaten days 5–8 |
+| **Day 8** | Main shop again. **Every 3rd one** (= every 24 days, before pair A) is also the **big trip** |
+
+### Every 24 days — the big trip (Costco), before pair A
+**Dry and canned:** rice · sushi rice · pasta · rolled oats · granola · red lentils · canned black, kidney and canary beans · crushed tomatoes · tomato paste · stock · evaporated milk 2%  
+**Sauces and oils:** oil · sesame oil · soy sauce · oyster sauce · rice vinegar · red wine vinegar · honey · light mayo · sriracha · Dijon · ketchup · ají amarillo paste · ají panca paste · peanut butter  
+**Spices:** salt · black pepper · cumin · chili powder · paprika · smoked paprika · turmeric · oregano · Italian herbs · cinnamon · bay leaves · sesame seeds  
+**Keeps for weeks:** onions · red onions · garlic · potatoes · parmesan · almonds · whey · coffee · sugar
+
+### Every 8 days — the main shop
+**Dairy and eggs:** eggs · carton egg whites · Greek yogurt 0% · milk 2% · feta  
+**Fresh that lasts a week+:** carrots · bell peppers (for the egg muffins) · limes · oranges · ginger · whole-grain bread (**keep it in the fridge**)  
+**Frozen** *(8 days' worth only, because the freezer is small):* berries · spinach · peas · edamame  
+**Plus pair 1's row** in the table below
+
+### Every 8 days, on day 4 — the top-up
+**Pair 2's row** in the table below · bananas
+
+### What each pair needs
+
+| Pair | Meat | Fresh and specific |
+|---|---|---|
+| **A** | 1.4 kg ground beef · 1.5 kg chicken thighs | 400 g couve · 2 tomatoes · 2 red peppers · green onions · 1 lime |
+| **B** | 1.5 kg top sirloin · 1.6 kg chicken thighs | 4 Roma tomatoes · 1 bell pepper · cilantro · green onions/parsley |
+| **C** | 1.4 kg stewing beef · 1.7 kg chicken thighs | 3 bunches cilantro · 300 g tomatoes · 300 g cucumber · 2 jalapeños · 4 limes · queso fresco |
+| **D** | 1.4 kg top sirloin · 1.6 kg chicken breast | 100 g basil · 300 g fresh spinach (or 120 g frozen) · 500 g mushrooms · queso fresco · 10% cream |
+| **E** | 1.35 kg ground turkey · 1.5 kg chicken breast | 3 bell peppers · 3 tomatoes · 200 g spinach · green onions · 1.3 kg frozen cassava · light cream cheese |
+| **F** | 1.3 kg ground turkey · 1.5 kg frozen shrimp | 300 g mushrooms · 2 mangoes · 400 g cucumber · red cabbage · green onions · 1 lime |
 
 *The macros are estimates from standard nutrition data, good to about ±10%. The scale and the regular weight check are what actually set the calories.*

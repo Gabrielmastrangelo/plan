@@ -13,7 +13,7 @@ Whichever one is next is the one you do, whatever the gap. **Plus a 15-minute wa
 |---|---|
 | **Day shifts** | Straight from work to the gym near work. Don't go home first |
 | **Night shifts** | ~16:00, before the shift |
-| **Off** | ~10:30 |
+| **Off** | Straight after the morning drop-off. Half the shake or a banana in the car, breakfast after |
 
 - **3 sessions in any 7 days.** Rest a day between sessions when you can. **Never more than 2 days in a row.**
 - **No gym on the first off day after a night block.** That's a recovery day. During nights, train ~16:00, never after a shift.
