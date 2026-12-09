@@ -72,6 +72,18 @@
 
 *Whey max 2 scoops a day, so oats + shake is the limit.*
 
+### If the weight stalls — checked every 4 weeks
+
+Compare the 7-day average weight with the 7-day average from 4 weeks earlier, and divide the difference by 4.
+
+| Losing per week | Do |
+|---|---|
+| **0.3–1.0 kg** | Nothing. It's working |
+| **< 0.3 kg** (and mostly on-plan days) | Trim the snack: the shake without the peanut butter and banana (≈ −190 kcal), or the yogurt bowl without the granola and honey (≈ −170). The recipes are shared, so change the snack, not the pot |
+| **> 1.0 kg** | Add a banana and a slice of bread a day (≈ +150 kcal) |
+
+Never judge a single day. It's mostly water.
+
 ---
 
 ## 🟢 Small plan — ~1,300 kcal · ~100–115 g protein
@@ -110,6 +122,16 @@
 
 - **Yogurt bowl:** 200 g Greek yogurt 0% · 80 g berries · 10 g honey. **≈ 190 kcal · 21 g**
 - **Orange + 2 hard-boiled eggs.** **≈ 205 kcal · 14 g**
+
+### If the weight stalls — checked every 4 weeks
+
+Weigh once a week, same weekday, in the morning before food. Every 4 weeks, average the last 4 weights and the 4 before, subtract, and divide by 4. Never judge one week.
+
+| Losing per week | Do |
+|---|---|
+| **0.2–0.6 kg** | Nothing. It's working |
+| **< 0.2 kg** (and mostly on plan) | Step 1: snack only on Orangetheory days. Still stuck 4 weeks later? Step 2: skip the honey in the oat jars (≈ −30 kcal). Still stuck 4 weeks after that? Step 3: weekday breakfast gets lighter: the muffin pack without the bread (≈ −100 kcal), or 30 g oats instead of 45 in the jars (≈ −60 kcal) |
+| **> 0.6 kg** | Have the snack every day |
 
 ---
 
