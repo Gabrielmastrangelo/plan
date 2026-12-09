@@ -395,6 +395,10 @@ Tuna & chickpea pasta salad · Korean beef bowl · picadinho · frango com quiab
 
 ## Groceries
 
+**🛒 [Tap the next meals → one combined list](groceries.html).** It adds up every recipe you pick, and you can tick things off in the store or send the list by text.
+
+<!-- The ingredient amounts are copied in groceries.html: if a recipe changes here, change it there too. -->
+
 **Meat is bought fresh for each cook**, so only the shrimp ever needs thawing. The freezer only holds frozen veg, berries and shrimp.
 
 | Day | What |

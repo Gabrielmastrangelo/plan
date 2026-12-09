@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groceries — pick the next meals</title>
+<!--
+  Grocery list builder. Tap the recipes (or a pair) you'll cook next → one combined list.
+  The ingredient amounts below are COPIED from FOOD.md. If a recipe changes there, change it here too.
+  Each item: [name, amount, unit, section].  amount null = just check you have it.
+  Sections: meat · produce · dairy · frozen · pantry (the big-trip stuff: check you have enough)
+-->
+<style>
+  :root{--fg:#1f2328;--muted:#6e7781;--line:#d0d7de;--bg:#fff;--soft:#f6f8fa;--accent:#0969da;--on:#ddf4ff}
+  @media (prefers-color-scheme:dark){:root{--fg:#e6edf3;--muted:#8d96a0;--line:#30363d;--bg:#0d1117;--soft:#161b22;--accent:#4493f8;--on:#12263f}}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--fg);background:var(--bg)}
+  main{max-width:720px;margin:0 auto;padding:16px 16px 80px}
+  a{color:var(--accent)}
+  h1{font-size:1.4em;margin:.2em 0 .1em}
+  h2{font-size:1.05em;margin:1.4em 0 .5em;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  .hint{color:var(--muted);font-size:.9em;margin:0 0 .8em}
+  .row{display:flex;flex-wrap:wrap;gap:8px}
+  button{font:inherit;color:inherit;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer}
+  button.on{background:var(--on);border-color:var(--accent);color:var(--accent);font-weight:600}
+  button.pair{border-radius:8px;min-width:3em;font-weight:600}
+  button.act{border-radius:8px}
+  .recipes button{text-align:left}
+  .summary{margin:1em 0 .2em;font-weight:600}
+  ul{list-style:none;margin:0;padding:0}
+  li{display:flex;gap:10px;align-items:baseline;padding:9px 2px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none}
+  li .box{flex:0 0 18px;height:18px;border:2px solid var(--line);border-radius:4px;align-self:center}
+  li .name{flex:1}
+  li .qty{color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+  li.done{opacity:.45}
+  li.done .name{text-decoration:line-through}
+  li.done .box{background:var(--accent);border-color:var(--accent)}
+  .note{color:var(--muted);font-size:.85em;display:block}
+  .empty{color:var(--muted);padding:1em 0}
+  .bar{position:sticky;bottom:0;background:var(--bg);padding:10px 0;border-top:1px solid var(--line);margin-top:1.5em}
+  label.toggle{display:flex;gap:8px;align-items:center;margin-top:12px;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+  <p><a href="./">← Plan</a></p>
+  <h1>🛒 Groceries</h1>
+  <p class="hint">Tap what you'll cook next. The list adds everything up. Tap an item in the store to tick it off.</p>
+
+  <h2>Pairs</h2>
+  <div class="row" id="pairs"></div>
+
+  <h2>Or single recipes</h2>
+  <div class="row recipes" id="recipes"></div>
+
+  <label class="toggle"><input type="checkbox" id="staples"> Add the main-shop staples (breakfasts &amp; snacks)</label>
+
+  <p class="summary" id="summary"></p>
+  <div id="list"></div>
+
+  <textarea id="fallback" hidden readonly rows="12" style="width:100%;margin-top:1em;font:inherit"></textarea>
+  <div class="bar row">
+    <button class="act" id="share">Share / copy list</button>
+    <button class="act" id="untick">Untick all</button>
+    <button class="act" id="clear">Clear selection</button>
+  </div>
+</main>
+
+<script>
+const RECIPES = {
+  1: {name: "Arroz chaufa de pollo", items: [
+    ["chicken thighs, boneless skinless", 1500, "g", "meat"],
+    ["eggs", 6, "", "dairy"],
+    ["red bell peppers", 2, "", "produce"],
+    ["green onions", 1, "bunch", "produce"],
+    ["ginger", 1, "tbsp", "produce"],
+    ["frozen peas", 300, "g", "frozen"],
+    ["rice", 480, "g", "pantry"],
+    ["oil", 25, "g", "pantry"],
+    ["sesame oil", 5, "g", "pantry"],
+    ["soy sauce", 100, "ml", "pantry"],
+    ["oyster sauce", 30, "g", "pantry"],
+    ["garlic", 3, "cloves", "pantry"],
+  ]},
+  2: {name: "Turkey chili", items: [
+    ["ground turkey, extra-lean", 1350, "g", "meat"],
+    ["bell peppers", 3, "", "produce"],
+    ["rice", 280, "g", "pantry"],
+    ["kidney beans", 2, "large cans", "pantry"],
+    ["crushed tomatoes", 2, "cans (796 ml)", "pantry"],
+    ["onions", 2, "", "pantry"],
+    ["oil", 15, "g", "pantry"],
+    ["chili powder", null, "", "pantry"],
+    ["cumin", null, "", "pantry"],
+    ["smoked paprika", null, "", "pantry"],
+  ]},
+  3: {name: "PF brasileiro", items: [
+    ["ground beef, extra-lean", 1400, "g", "meat"],
+    ["couve (collard greens)", 400, "g", "produce"],
+    ["tomatoes", 2, "", "produce"],
+    ["limes", 1, "", "produce"],
+    ["rice", 360, "g", "pantry"],
+    ["black beans", 2, "large cans", "pantry"],
+    ["onions", 2, "", "pantry"],
+    ["oil", 25, "g", "pantry"],
+    ["garlic", 6, "cloves", "pantry"],
+    ["bay leaves", null, "", "pantry"],
+    ["cumin", null, "", "pantry"],
+  ]},
+  4: {name: "Lomo saltado", items: [
+    ["top sirloin", 1500, "g", "meat"],
+    ["Roma tomatoes", 4, "", "produce"],
+    ["cilantro", 1, "bunch", "produce"],
+    ["rice", 400, "g", "pantry"],
+    ["yellow potatoes", 800, "g", "pantry"],
+    ["red onions", 2, "", "pantry"],
+    ["ají amarillo paste", 30, "g", "pantry"],
+    ["soy sauce", 80, "ml", "pantry"],
+    ["red wine vinegar", 30, "ml", "pantry"],
+    ["oil", 30, "g", "pantry"],
+    ["garlic", 4, "cloves", "pantry"],
+    ["cumin", null, "", "pantry"],
+  ]},
+  5: {name: "Galinhada", items: [
+    ["chicken thighs, boneless skinless", 1600, "g", "meat"],
+    ["bell peppers", 1, "", "produce"],
+    ["carrots", 1, "", "produce"],
+    ["green onions", 1, "bunch", "produce", "or parsley, for the galinhada"],
+    ["frozen peas", 300, "g", "frozen"],
+    ["rice", 560, "g", "pantry"],
+    ["onions", 1, "", "pantry"],
+    ["tomato paste", 50, "g", "pantry"],
+    ["chicken stock", 1400, "ml", "pantry"],
+    ["oil", 20, "g", "pantry"],
+    ["garlic", 4, "cloves", "pantry"],
+    ["turmeric", null, "", "pantry"],
+    ["paprika", null, "", "pantry"],
+  ]},
+  6: {name: "Turkey & lentil bolognese", items: [
+    ["ground turkey, extra-lean", 1300, "g", "meat"],
+    ["mushrooms", 300, "g", "produce"],
+    ["carrots", 1, "", "produce"],
+    ["pasta", 360, "g", "pantry"],
+    ["red lentils", 200, "g", "pantry"],
+    ["crushed tomatoes", 2, "cans (796 ml)", "pantry"],
+    ["onions", 1, "", "pantry"],
+    ["parmesan", 32, "g", "pantry"],
+    ["oil", 15, "g", "pantry"],
+    ["garlic", 3, "cloves", "pantry"],
+    ["Italian herbs", null, "", "pantry"],
+  ]},
+  7: {name: "Pollo a la brasa bowl", items: [
+    ["chicken thighs, boneless skinless", 1700, "g", "meat"],
+    ["tomatoes", 300, "g", "produce"],
+    ["cucumber", 300, "g", "produce"],
+    ["limes", 4, "", "produce"],
+    ["cilantro", 1, "bunch", "produce"],
+    ["jalapeños", 2, "", "produce"],
+    ["Greek yogurt 0%", 250, "g", "dairy"],
+    ["queso fresco", 40, "g", "dairy", "feta works for the ají verde"],
+    ["rice", 520, "g", "pantry"],
+    ["red onions", 1, "", "pantry"],
+    ["soy sauce", 60, "ml", "pantry"],
+    ["ají panca paste", 30, "g", "pantry"],
+    ["oil", 15, "g", "pantry"],
+    ["garlic", 6, "cloves", "pantry"],
+    ["cumin", null, "", "pantry"],
+    ["oregano", null, "", "pantry"],
+    ["black pepper", null, "", "pantry"],
+  ]},
+  8: {name: "Strogonoff de frango", items: [
+    ["chicken breast", 1600, "g", "meat"],
+    ["mushrooms", 500, "g", "produce"],
+    ["10% cream (half-and-half)", 250, "ml", "dairy"],
+    ["rice", 560, "g", "pantry"],
+    ["onions", 2, "", "pantry"],
+    ["tomato paste", 70, "g", "pantry"],
+    ["ketchup", 30, "g", "pantry"],
+    ["Dijon mustard", 15, "g", "pantry"],
+    ["oil", 15, "g", "pantry"],
+    ["garlic", 3, "cloves", "pantry"],
+    ["paprika", null, "", "pantry"],
+  ]},
+  9: {name: "Seco de res", items: [
+    ["stewing beef, lean", 1400, "g", "meat"],
+    ["cilantro", 2, "bunch", "produce", "seco needs 2 big bunches (~150 g)"],
+    ["carrots", 2, "", "produce"],
+    ["frozen peas", 200, "g", "frozen"],
+    ["rice", 400, "g", "pantry"],
+    ["canary beans (or pinto)", 2, "cans", "pantry"],
+    ["onions", 2, "", "pantry"],
+    ["ají amarillo paste", 40, "g", "pantry"],
+    ["beef stock", 500, "ml", "pantry"],
+    ["oil", 20, "g", "pantry"],
+    ["garlic", 5, "cloves", "pantry"],
+    ["cumin", null, "", "pantry"],
+  ]},
+  10: {name: "Escondidinho de frango", items: [
+    ["chicken breast", 1500, "g", "meat"],
+    ["tomatoes", 3, "", "produce"],
+    ["fresh spinach", 200, "g", "produce"],
+    ["green onions", 1, "bunch", "produce"],
+    ["milk 2%", 200, "ml", "dairy"],
+    ["light cream cheese", 150, "g", "dairy"],
+    ["frozen cassava", 1300, "g", "frozen"],
+    ["onions", 2, "", "pantry"],
+    ["tomato paste", 30, "g", "pantry"],
+    ["parmesan", 60, "g", "pantry"],
+    ["oil", 15, "g", "pantry"],
+    ["garlic", 4, "cloves", "pantry"],
+    ["paprika", null, "", "pantry"],
+  ]},
+  11: {name: "Tallarines verdes con bistec", items: [
+    ["top sirloin", 1400, "g", "meat"],
+    ["basil", 100, "g", "produce"],
+    ["fresh spinach", 300, "g", "produce"],
+    ["queso fresco", 150, "g", "dairy"],
+    ["pasta", 520, "g", "pantry", "spaghetti or linguine for the tallarines"],
+    ["evaporated milk 2%", 250, "ml", "pantry"],
+    ["onions", 1, "", "pantry"],
+    ["oil", 15, "g", "pantry"],
+    ["garlic", 2, "cloves", "pantry"],
+  ]},
+  12: {name: "Shrimp poke bowl", items: [
+    ["raw shrimp, peeled (frozen)", 1500, "g", "frozen", "buy 4 days before cooking, thaw in the fridge the night before"],
+    ["frozen edamame", 400, "g", "frozen", "shelled"],
+    ["mangoes", 2, "", "produce"],
+    ["cucumber", 400, "g", "produce"],
+    ["carrots", 300, "g", "produce"],
+    ["red cabbage", 200, "g", "produce"],
+    ["green onions", 1, "bunch", "produce"],
+    ["limes", 1, "", "produce"],
+    ["ginger", 1, "tsp", "produce"],
+    ["sushi rice", 520, "g", "pantry"],
+    ["soy sauce", 100, "ml", "pantry"],
+    ["rice vinegar", 60, "ml", "pantry"],
+    ["sesame oil", 20, "g", "pantry"],
+    ["honey", 20, "g", "pantry"],
+    ["light mayo", 80, "g", "pantry"],
+    ["sriracha", 30, "g", "pantry"],
+    ["sesame seeds", 20, "g", "pantry"],
+  ]},
+};
+const PAIRS = {A:[3,1], B:[4,5], C:[9,7], D:[11,8], E:[2,10], F:[6,12]};
+// The every-8-days main shop (breakfasts & snacks). Amounts live in each person's own file.
+const STAPLES = [
+  ["eggs","dairy"],["carton egg whites","dairy"],["Greek yogurt 0%","dairy"],["milk 2%","dairy"],["feta","dairy"],
+  ["carrots","produce"],["bell peppers (egg muffins)","produce"],["limes","produce"],["oranges","produce"],
+  ["ginger","produce"],["whole-grain bread","produce"],["bananas","produce"],
+  ["frozen berries","frozen"],["frozen spinach","frozen"],["frozen peas","frozen"],["frozen edamame","frozen"],
+];
+const SECTIONS = [
+  ["meat","Meat & fish"],["produce","Produce & bakery"],["dairy","Dairy & eggs"],["frozen","Frozen"],
+  ["pantry","Check you have enough (big-trip pantry)"],
+];
+
+// ---- state: selection lives in the URL (so a link can be shared) and in localStorage ----
+const $ = id => document.getElementById(id);
+let sel = new Set(), staples = false, ticked = new Set();
+function load(){
+  const h = new URLSearchParams(location.hash.slice(1));
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem("groceries") || "{}") || {}; } catch (e) {}
+  const r = h.has("r") ? h.get("r") : (saved.r || "");
+  sel = new Set(r.split(",").map(Number).filter(n => RECIPES[n]));
+  staples = h.has("s") ? h.get("s") === "1" : !!saved.s;
+  // ticks only belong to the list they were made on: a different selection starts clean
+  const same = selKey() === (saved.r || "") && staples === !!saved.s;
+  ticked = new Set(same ? (saved.t || []) : []);
+}
+function selKey(){ return [...sel].sort((a,b)=>a-b).join(","); }
+function save(){
+  const r = selKey();
+  try { localStorage.setItem("groceries", JSON.stringify({r, s: staples, t: [...ticked]})); } catch (e) {}
+  history.replaceState(null, "", "#r=" + r + (staples ? "&s=1" : ""));
+}
+
+// ---- merge: same name + unit are summed; same name, different units are listed together ----
+function build(){
+  const map = new Map();                       // key = section|name
+  const add = (name, q, unit, sec, note) => {
+    const k = sec + "|" + name;
+    if (!map.has(k)) map.set(k, {name, sec, amounts: new Map(), notes: new Set(), check: false});
+    const it = map.get(k);
+    if (q == null) it.check = true; else it.amounts.set(unit, (it.amounts.get(unit) || 0) + q);
+    if (note) it.notes.add(note);
+  };
+  [...sel].sort((a,b)=>a-b).forEach(n => RECIPES[n].items.forEach(([name,q,u,s,note]) => add(name,q,u,s,note)));
+  if (staples) STAPLES.forEach(([name,s]) => add(name, null, "", s, "staple"));
+  return map;
+}
+function fmt(q, u){
+  const r = x => +x.toFixed(2);
+  if (u === "g"  && q >= 1000) return r(q/1000) + " kg";
+  if (u === "ml" && q >= 1000) return r(q/1000) + " L";
+  if (u === "tsp" && q >= 3)   return r(q/3) + " tbsp";
+  if (u === "bunch" && q > 1) u = "bunches";
+  return r(q) + (u ? " " + u : "");
+}
+function qtyText(it){
+  // fold tsp into tbsp so "ginger 1 tbsp + 1 tsp" reads as one amount
+  const a = new Map(it.amounts);
+  if (a.has("tbsp") && a.has("tsp") && a.get("tsp") % 3 === 0) { a.set("tsp", a.get("tsp") + a.get("tbsp")*3); a.delete("tbsp"); }
+  const parts = [...a].map(([u,q]) => fmt(q,u));
+  if (!parts.length) return it.notes.has("staple") ? "as usual" : "have it?";
+  return parts.join(" + ") + (it.notes.has("staple") ? " + usual" : "");
+}
+
+// ---- render ----
+function render(){
+  $("pairs").innerHTML = ""; $("recipes").innerHTML = "";
+  for (const [p, rs] of Object.entries(PAIRS)) {
+    const b = document.createElement("button");
+    b.className = "pair" + (rs.every(n => sel.has(n)) ? " on" : "");
+    b.textContent = p;
+    b.title = rs.map(n => RECIPES[n].name).join(" + ");
+    b.onclick = () => { const all = rs.every(n => sel.has(n)); rs.forEach(n => all ? sel.delete(n) : sel.add(n)); update(); };
+    $("pairs").append(b);
+  }
+  for (const [n, r] of Object.entries(RECIPES)) {
+    const b = document.createElement("button");
+    b.className = sel.has(+n) ? "on" : "";
+    b.textContent = n + " · " + r.name;
+    b.onclick = () => { sel.has(+n) ? sel.delete(+n) : sel.add(+n); update(); };
+    $("recipes").append(b);
+  }
+  $("staples").checked = staples;
+
+  const items = build();
+  $("summary").textContent = sel.size
+    ? [...sel].sort((a,b)=>a-b).map(n => n + " " + RECIPES[n].name).join(" · ") + `  (${sel.size * 8} containers)`
+    : "";
+  const list = $("list"); list.innerHTML = "";
+  if (!items.size) { list.innerHTML = '<p class="empty">Nothing picked yet.</p>'; return; }
+  for (const [sec, title] of SECTIONS) {
+    const rows = [...items.values()].filter(it => it.sec === sec)
+      .sort((a,b) => a.name.localeCompare(b.name));
+    if (!rows.length) continue;
+    const h = document.createElement("h2"); h.textContent = title; list.append(h);
+    const ul = document.createElement("ul");
+    for (const it of rows) {
+      const key = sec + "|" + it.name;
+      const li = document.createElement("li");
+      if (ticked.has(key)) li.className = "done";
+      const notes = [...it.notes].filter(x => x !== "staple");
+      li.innerHTML = '<span class="box"></span><span class="name"></span><span class="qty"></span>';
+      li.querySelector(".name").textContent = it.name;
+      if (notes.length) { const s = document.createElement("span"); s.className = "note"; s.textContent = notes.join("; "); li.querySelector(".name").append(s); }
+      li.querySelector(".qty").textContent = qtyText(it);
+      li.onclick = () => { ticked.has(key) ? ticked.delete(key) : ticked.add(key); li.classList.toggle("done"); save(); };
+      ul.append(li);
+    }
+    list.append(ul);
+  }
+}
+function update(){ ticked.clear(); save(); render(); }
+
+function asText(){
+  const items = build(); const out = ["Groceries: " + [...sel].sort((a,b)=>a-b).map(n => RECIPES[n].name).join(", ")];
+  for (const [sec, title] of SECTIONS) {
+    const rows = [...items.values()].filter(it => it.sec === sec && !ticked.has(sec + "|" + it.name))
+      .sort((a,b) => a.name.localeCompare(b.name));
+    if (!rows.length) continue;
+    out.push("", title.toUpperCase());
+    rows.forEach(it => out.push("☐ " + it.name + " — " + qtyText(it)));
+  }
+  return out.join("\n");
+}
+$("share").onclick = async () => {
+  const text = asText();
+  if (navigator.share) { try { await navigator.share({text}); return; } catch (e) { if (e.name === "AbortError") return; } }
+  try {
+    await navigator.clipboard.writeText(text);
+    $("share").textContent = "Copied ✓"; setTimeout(() => $("share").textContent = "Share / copy list", 1500);
+  } catch (e) {
+    const t = $("fallback"); t.hidden = false; t.value = text; t.focus(); t.select();
+  }
+};
+$("untick").onclick = () => update();
+$("clear").onclick = () => { sel.clear(); ticked.clear(); staples = false; update(); };
+$("staples").onchange = e => { staples = e.target.checked; update(); };
+window.addEventListener("hashchange", () => { load(); render(); });
+
+load(); render();
+</script>
+</body>
+</html>
