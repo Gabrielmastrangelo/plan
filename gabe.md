@@ -1,6 +1,6 @@
 # Gabe — your plan
 
-**Goal:** lose fat steadily (~0.5 kg/week), get strong without hurting the back, stand straighter.
+**Goal:** lose fat steadily (~0.5–1 kg/week), get strong without hurting the back, stand straighter.
 **Checkpoint:** July 2027. Hiking the North Shore (Jul 7–19) and beach volleyball.
 **Restart weight:** 126.0 kg on 2026-11-25. *Simplified plan from 2026-12-08.*
 
@@ -24,15 +24,19 @@
 
 **A good week** = 3 gym sessions + mostly `y` days + the log written. That's the whole bar.
 
-## Your day — 2600 kcal · ~200 g protein. Same every day: work, night or off
+## Your day — ~2000 kcal · ~180 g protein. Same every day: work, night or off
+
+**2000 kcal is your doctor's number (Dec 2026).**
 
 | Meal | What | ≈ kcal | ≈ protein |
 |---|---|---|---|
-| **Breakfast** | Oats **or** Egg plate | 630 | 50 g |
+| **Breakfast** | Oats **or** Egg plate | 430 | 39 g |
 | **Lunch** | 1 **big** container ([Food](food.md)) | 750 | 60 g |
-| **Snack** | Shake **or** Yogurt bowl | 490 | 39 g |
+| **Snack** | Shake **or** Mini yogurt | 130 | 22 g |
 | **Dinner** | 1 **big** container ([Food](food.md)) | 750 | 60 g |
-| | **Day** | **≈ 2600** | **≈ 210 g** |
+| | **Day** | **≈ 2050** | **≈ 180 g** |
+
+**Still hungry or not feeling well after all 4?** Water first, then free veg, then **one backup** (≈ 200–250 kcal: yogurt + banana, eggs + toast, edamame + apple, or a protein bar). It still counts as `y`. Needed it 4+ days in a week → tell your doctor. Details: [Meals](meals.md#backup).
 
 **What's in each breakfast and snack, and what time to eat them on day shifts, night shifts and weeks off:** [Meals](meals.md).
 
@@ -47,7 +51,7 @@
 Take the **7-day average weight** for the last 7 days and the 7-day average from 4 weeks earlier. Subtract and divide by 4.
 **First real check: Mon Jan 25.** The log only restarts in December, so Dec 21 has nothing to compare against.
 
-What to do with the result (trim or add food): **[Meals](meals.md)** → *Gabe → If the weight stalls*.
+What to do with the result: **[Meals](meals.md)** → *Gabe → If the weight stalls*.
 
 Never judge a single day's weight. It's mostly water.
 

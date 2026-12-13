@@ -392,20 +392,20 @@ p.credit{font-size:.7em;color:#888;margin:.2em 0 1em}
 <a id="oats"></a>
 ## Breakfast — overnight oats
 
-**Make them on cook day: one jar for each oats breakfast in the next 4 days** (up to 4 each; fewer on days with the egg plate, the muffins or weekend bread). They keep 4 days in the fridge, the same as the containers. A jar not eaten by day 4 goes in the bin. Eat cold.
+**Make them on cook day: one jar for each oats breakfast in the next 4 days** (up to 4 each; fewer on days with the egg plate, the muffins or weekend bread). **Gabe and Mara eat the same jar.** They keep 4 days in the fridge, the same as the containers. A jar not eaten by day 4 goes in the bin. Eat cold.
 
-| Per jar | Gabe | Mara |
-|---|---|---|
-| Rolled oats | 70 g | 45 g |
-| Whey | 1 scoop | 20 g (⅔ scoop) |
-| Greek yogurt 0% | 150 g | 120 g |
-| Milk 2% | 150 ml | 100 ml |
-| Honey | 10 g (½ tbsp) | 10 g (½ tbsp) |
-| Cinnamon, pinch of salt | ✓ | ✓ |
-| Berries (frozen is fine) | 80 g | 80 g |
-| **≈ kcal · protein** | **640 · 54 g** | **445 · 40 g** |
+| Per jar | Both |
+|---|---|
+| Rolled oats | 45 g |
+| Whey | 20 g (⅔ scoop) |
+| Greek yogurt 0% | 120 g |
+| Milk 2% | 100 ml |
+| Honey | 10 g (½ tbsp) |
+| Cinnamon, pinch of salt | ✓ |
+| Berries (frozen is fine) | 80 g |
+| **≈ kcal · protein** | **445 · 40 g** |
 
-**For 8 jars (4 each):** 460 g oats · 4 scoops + 80 g whey · 1.1 kg yogurt · 1 L milk · 80 g honey · 640 g berries.
+**For 8 jars (4 each):** 360 g oats · 160 g whey · 960 g yogurt · 800 ml milk · 80 g honey · 640 g berries.
 
 1. First stir the whey into the milk in the jar, so it doesn't clump. Then add the oats, yogurt, honey, cinnamon and salt.
 2. Stir well, lid on, straight into the fridge.
@@ -459,11 +459,11 @@ Tuna & chickpea pasta salad · Korean beef bowl · picadinho · frango com quiab
 | **Day 8** | Main shop again. **Every 3rd one** (= every 24 days, before pair A) is also the **big trip** |
 
 ### Every 24 days — the big trip (Costco), before pair A
-**Dry and canned:** rice · sushi rice · pasta · rolled oats · granola · red lentils · canned black, kidney and canary beans · crushed tomatoes · tomato paste · stock · evaporated milk 2%  
-**Sauces and oils:** oil · sesame oil · soy sauce · oyster sauce · rice vinegar · red wine vinegar · honey · light mayo · sriracha · Dijon · ketchup · ají amarillo paste · ají panca paste · peanut butter  
+**Dry and canned:** rice · sushi rice · pasta · rolled oats · red lentils · canned black, kidney and canary beans · crushed tomatoes · tomato paste · stock · evaporated milk 2%  
+**Sauces and oils:** oil · sesame oil · soy sauce · oyster sauce · rice vinegar · red wine vinegar · honey · light mayo · sriracha · Dijon · ketchup · ají amarillo paste · ají panca paste  
 **Spices:** salt · black pepper · cumin · chili powder · paprika · smoked paprika · turmeric · oregano · Italian herbs · cinnamon · bay leaves · sesame seeds  
 **Canned fish (tired nights):** skipjack tuna in water ×9 · sardines in olive oil ×6 · salmon ×3 · white beans ×2 · microwave rice pouches ×6 · capers  
-**Keeps for weeks:** onions · red onions · garlic · potatoes · parmesan · almonds · whey · coffee · sugar
+**Keeps for weeks:** onions · red onions · garlic · potatoes · parmesan · whey · coffee · sugar
 
 ### Every 8 days — the main shop
 **Dairy and eggs:** eggs · carton egg whites · Greek yogurt 0% · milk 2% · feta  

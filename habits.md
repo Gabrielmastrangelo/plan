@@ -41,7 +41,7 @@
 | **Scale** | After I get up and use the bathroom, I step on the scale and log it. The scale stays out on the floor, not in a cupboard |
 | **Gym, day shifts** | Straight from work to the gym. The bag lives in the car. **Never go home first** |
 | **Gym, night shifts** | At 15:30 I put on gym clothes. That's the two-minute version, and the rest follows |
-| **Gym, off days** | After the morning drop-off, I drive straight to the gym. Half the shake or a banana in the car, breakfast after |
+| **Gym, off days** | After the morning drop-off, I drive straight to the gym. The snack shake in the car, breakfast after |
 | **Walk** | After lunch, I walk 15 min before I sit down |
 | **Cook day** | Every 4 days, in the calendar like a shift. Before a work block: the day before it starts, and day 4 |
 

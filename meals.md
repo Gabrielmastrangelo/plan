@@ -6,16 +6,21 @@
 
 ---
 
-## 🔵 Gabe — 2600 kcal · ~200 g protein
+## 🔵 Gabe — ~2000 kcal · ~180 g protein
+
+**Your doctor's number (Dec 2026).** Lunch and dinner are still the 2 big containers (1500 kcal). Breakfast and the snack got smaller to make up the rest.
 
 **The same 4 meals every day. Only the clock moves with the shift.**
 
 | Meal | What | ≈ kcal · protein |
 |---|---|---|
-| **Breakfast** | Oats **or** Egg plate | 630 · 50 g |
+| **Breakfast** | Oats **or** Egg plate | 430 · 39 g |
 | **Lunch** | 1 **big** container | 750 · 60 g |
-| **Snack** | Shake **or** Yogurt bowl (Caprese plate a few times a week at most: less protein) | 490 · 39 g |
+| **Snack** | Shake **or** Mini yogurt | 130 · 22 g |
 | **Dinner** | 1 **big** container | 750 · 60 g |
+| | **Day** | **≈ 2050 · 180 g** |
+
+Still hungry, or not feeling well, after all of that? There's a backup: see [Still hungry or not feeling well](#backup) below.
 
 ### ☀️ Day shift (06:00–18:00)
 
@@ -23,7 +28,7 @@
 |---|---|---|
 | **06:30** | Breakfast: **Oats** jar | Work |
 | **12:00** | Lunch: big container | Work |
-| **15:30** | Snack: **Yogurt bowl**, or the shake made the night before (keep it cold; add the banana fresh if you can) | Work. It's also the fuel for the gym |
+| **15:30** | Snack: **Shake** (whey in a shaker, add cold water at work) or **Mini yogurt** | Work. It's also the fuel for the gym |
 | 18:10 | *Gym near work, if it's a gym day* | |
 | **19:30** | Dinner: big container, then the 15-min walk | Home |
 
@@ -38,41 +43,57 @@
 | 16:00 | *Gym near home, if it's a gym day* | |
 | **17:00** | Lunch: big container, right after the gym (or pack it and eat it at work if you're short on time) | Home |
 | **22:30** | Dinner: big container | Work |
-| **03:00** | Snack: **Yogurt bowl** (or the shake, kept cold). It gets you through the worst hour | Work |
+| **03:00** | Snack: **Shake** or **Mini yogurt**. If 03:00 is rough, that's what the [backup](#backup) is for | Work |
 | 06:30 | *Home. Nothing to eat. Sleep* | |
 
 - **Last coffee ~01:00**, so it's out of the system by bedtime.
-- **Nothing after the 03:00 snack.** Eating at 06:30 makes for worse sleep.
+- **Nothing after 03:00** (the snack, or the backup if you needed it). Eating at 06:30 makes for worse sleep.
 
 ### 🏖️ Week off
 
 | When | Gym day | No gym |
 |---|---|---|
-| ~08:00 | **Half the shake** (or a banana) in the car after the drop-off, then gym | |
+| ~08:00 | **The shake** in the car after the drop-off, then gym. That's the day's snack | |
 | **Breakfast** | **~10:00**, after the gym | **08:30** |
 | **Lunch** | **13:30** | **12:30** |
-| **Snack** | **16:30**: the other half of the shake | **16:00** |
+| **Snack** | *(had it at 08:00)* | **16:00** |
 | **Dinner** | **19:30**, together | **19:30**, together |
 
 **The first day off after nights** (no gym that day): sleep until ~noon, then breakfast **12:30** · lunch **15:30** · snack **18:00** · dinner **20:30**. Go to bed at a normal time to get back on days.
 
 ### What's in breakfast and the snack
 
-**Oats** **≈ 640 kcal · 54 g**: the overnight oats jar, Gabe's size. Recipe: [Food → Overnight oats](food.md#oats).
+**Oats** **≈ 445 kcal · 40 g**: the overnight oats jar. Same jar as Mara's now. Recipe: [Food → Overnight oats](food.md#oats).
 
-**Egg plate** **≈ 620 kcal · 50 g**  
-3 eggs + 150 g carton egg whites, scrambled in 5 g oil (1 tsp) · 80 g spinach · 30 g feta · 2 slices whole-grain bread.
+**Egg plate** **≈ 420 kcal · 38 g**  
+2 eggs + 150 g carton egg whites, scrambled in 5 g oil (1 tsp) · 80 g spinach · 15 g feta · 1 slice whole-grain bread.
 
-**Shake** **≈ 485 kcal · 39 g**  
-1 scoop whey · 300 ml milk 2% · 1 banana · 15 g peanut butter (1 tbsp). Blend.
+**Shake** **≈ 120 kcal · 24 g**  
+1 scoop whey · 300 ml cold water. Shake.
 
-**Yogurt bowl** **≈ 500 kcal · 38 g**  
-300 g Greek yogurt 0% · 35 g granola · 100 g berries · 10 g honey (½ tbsp) · 15 g almonds (~12).
+**Mini yogurt** **≈ 145 kcal · 21 g**  
+200 g Greek yogurt 0% · 50 g berries.
 
-**Caprese plate** *(a treat option, a few times a week at most)* **≈ 480 kcal · 27 g**  
-1 ball fior di latte (125 g) · 1–2 tomatoes · 1 tsp olive oil (measured) · salt · 1 slice whole-grain bread. Burrata instead: **100 g** burrata on the same plate (≈ 470 kcal · 20 g; it's fattier with less protein).
+<a id="backup"></a>
+### Still hungry or not feeling well — the backup
 
-*Whey max 2 scoops a day, so oats + shake is the limit.*
+**For after you've eaten the 4 meals.** Go down the steps and stop when you feel okay.
+
+1. **Water first.** A big glass, or tea or sparkling water. Thirst and the end of a coffee often feel like hunger. Give it 15 min.
+2. **Just hungry?** Raw veg, as much as you want: mini cucumbers, snap peas, baby carrots, cherry tomatoes. Or 1 small seaweed pack or 1 mug of broth (salty, so just one).
+3. **Not feeling well?** Shaky, light-headed, weak, a headache, can't focus, or a hard gym day or night shift. **Eat one backup, then sit for 15 min:**
+
+| Backup — pick one | ≈ kcal · protein |
+|---|---|
+| 200 g Greek yogurt 0% + 1 banana | 225 · 21 g |
+| 2 hard-boiled eggs + 1 slice whole-grain toast | 240 · 17 g |
+| ½ cup shelled edamame (from the 8-day bag, steamed) + 1 apple | 190 · 9 g |
+| 1 protein bar | 190–250 · 15–20 g |
+
+- **One backup a day, at most.** Eaten like this, it's part of the plan: the day is still a `y`. Still hungry after it? Only the raw veg from step 2.
+- **Hungry before the 4 meals are done** (say 01:00 on nights)? Eat the snack early instead.
+- **Needed it 4 or more days in a week?** 2000 may be too low with shifts and the gym. **Tell your doctor.** Don't just add food on your own.
+- **Still dizzy or faint after eating, or it keeps happening?** That's not a food problem. Call your doctor or **811** (HealthLink BC). Chest pain or fainting: **911**.
 
 ### If the weight stalls — checked every 5 weeks, at the end of each shift cycle
 
@@ -81,10 +102,10 @@ Compare the 7-day average weight with the 7-day average from 4 weeks earlier, an
 | Losing per week | Do |
 |---|---|
 | **0.3–1.0 kg** | Nothing. It's working |
-| **< 0.3 kg** (and mostly on-plan days) | Trim the snack: the shake without the peanut butter and banana (≈ −190 kcal), or the yogurt bowl without the granola and honey (≈ −170). The recipes are shared, so change the snack, not the pot |
-| **> 1.0 kg** | Add a banana and a slice of bread a day (≈ +150 kcal) |
+| **< 0.3 kg** (and mostly on-plan days) | Don't eat less than 2000 on your own. Bring the numbers to your doctor |
+| **> 1.0 kg** | Fine if you feel good. If you're also needing the backup most days, tell your doctor at the next visit |
 
-Never judge a single day. It's mostly water.
+Never judge a single day. It's mostly water. The first 2–3 weeks on fewer calories usually drop fast (water), so don't judge those either.
 
 ---
 
@@ -110,7 +131,7 @@ Never judge a single day. It's mostly water.
 
 ### What's in breakfast and the snack
 
-**Overnight oats** **≈ 445 kcal · 40 g**: Mara's size. Recipe: [Food → Overnight oats](food.md#oats).
+**Overnight oats** **≈ 445 kcal · 40 g**: the same jar as Gabe's. Recipe: [Food → Overnight oats](food.md#oats).
 
 **Egg muffin pack** **≈ 425 kcal · 33 g**  
 *One batch (keeps 4 days in the fridge):* 8 eggs · 400 g carton egg whites · 150 g spinach, chopped · 2 bell peppers, diced · 60 g feta · salt, pepper. Whisk and pour into **2 greased 12-cup muffin tins** (24 small muffins). Bake 180 °C for 18–20 min, until set in the middle.  
@@ -132,16 +153,16 @@ Weigh once a week, same weekday, in the morning before food. Every 4 weeks, aver
 | Losing per week | Do |
 |---|---|
 | **0.2–0.6 kg** | Nothing. It's working |
-| **< 0.2 kg** (and mostly on plan) | Step 1: snack only on Orangetheory days. Still stuck 4 weeks later? Step 2: skip the honey in the oat jars (≈ −30 kcal). Still stuck 4 weeks after that? Step 3: weekday breakfast gets lighter: the muffin pack without the bread (≈ −100 kcal), or 30 g oats instead of 45 in the jars (≈ −60 kcal) |
+| **< 0.2 kg** (and mostly on plan) | Step 1: snack only on Orangetheory days. Still stuck 4 weeks later? Step 2: skip the honey in your oat jars only; mix Gabe's first (≈ −30 kcal). Still stuck 4 weeks after that? Step 3: weekday breakfast gets lighter: the muffin pack without the bread (≈ −100 kcal), or 30 g oats instead of 45 in your jars only (≈ −60 kcal) |
 | **> 0.6 kg** | Have the snack every day |
 
 ---
 
 ## Snacks at home — the Costco run
 
-The planned snacks above come first. Everything here is for **real hunger outside the plan**, and it still **adds to the day**.
+The planned snacks above come first. Everything here is for **real hunger outside the plan**, and it still **adds to the day**. **Gabe:** use [the backup](#backup) first.
 
-**Stock the planned snacks** (cheapest at Costco): Greek yogurt 0% (big tubs) · milk 2% · eggs + carton egg whites · oranges · bananas · tomatoes · fior di latte or burrata · whey · whole almonds · peanut butter · granola · honey.  
+**Stock the planned snacks** (cheapest at Costco): Greek yogurt 0% (big tubs) · milk 2% · eggs + carton egg whites · oranges · bananas · tomatoes · fior di latte or burrata · whey · honey · apples · protein bars (for Gabe's backup) · seaweed snacks.  
 **Not frozen bags:** the freezer is small, so berries and edamame stay in the normal 8-day shop ([Food](food.md)).
 
 **Low-calorie extras: grab these first when hungry**
@@ -151,14 +172,13 @@ The planned snacks above come first. Everything here is for **real hunger outsid
 | Mini cucumbers, snap peas, baby carrots, cherry tomatoes | 20–40 a handful |
 | Roasted seaweed snack | ~30 per small 5 g pack · ~80–100 per big Kirkland pack (17 g). Check the label |
 | Apple | ~95 |
-| Edamame in the pod (from the 8-day frozen bag, steamed), 1 cup of pods | ~110 · 9 g protein |
+| Shelled edamame (from the 8-day frozen bag, steamed), ½ cup | ~95 · 9 g protein |
 | Hummus single cup, **with veg** (not chips) | ~150 a cup |
 
 **Looks healthy, easy to overeat. Skip it, or treat it as a planned treat**
 
 - **Trail mix, mixed nuts, dried mango:** two handfuls is 500+ kcal.
-- **Protein bars:** 190–250 kcal each. **Mara only:** one can **replace** her snack, but never goes on top of it. For Gabe a bar is too small to replace his ~490 kcal snack.
-- **Granola:** only measured into the yogurt bowl. Never eat it from the bag.
+- **Protein bars:** 190–250 kcal each. For Mara one can **replace** her snack; for Gabe one can be the **backup**. Never on top of those.
 - **Veggie straws, popcorn tubs, "keto" snacks.**
 - **Beef jerky:** decent protein, but very salty and pricey. Okay now and then on night shifts.
 
