@@ -53,7 +53,7 @@
   <h2>Or single recipes</h2>
   <div class="row recipes" id="recipes"></div>
 
-  <h2>Breakfast &amp; tired nights</h2>
+  <h2>Breakfast, tired nights &amp; simple plates</h2>
   <div class="row recipes" id="extras"></div>
 
   <label class="toggle"><input type="checkbox" id="staples"> Add the main-shop staples (breakfasts &amp; snacks)</label>
@@ -296,6 +296,63 @@ const RECIPES = {
     ["cucumber", 1, "", "produce"],
     ["soy sauce", 25, "ml", "pantry"],
     ["sesame seeds", 5, "g", "pantry"],
+  ]},
+  // ---- simple plates (19-28): FOOD.md "Simple plate". Each = 1 dinner for both (Gabe + Mara). Rice dry, potatoes raw.
+  19: {name: "Plate: Chicken + rice", extra: true, items: [
+    ["chicken breast", 400, "g", "meat"],
+    ["rice", 130, "g", "pantry"],
+    ["frozen mixed veg", 320, "g", "frozen"],
+    ["oil", 15, "g", "pantry"],
+  ]},
+  20: {name: "Plate: Chicken + potato", extra: true, items: [
+    ["chicken breast", 400, "g", "meat"],
+    ["yellow potatoes", 620, "g", "pantry"],
+    ["frozen mixed veg", 320, "g", "frozen"],
+    ["oil", 15, "g", "pantry"],
+  ]},
+  21: {name: "Plate: Ground beef + rice", extra: true, items: [
+    ["ground beef, extra-lean", 400, "g", "meat"],
+    ["rice", 110, "g", "pantry"],
+    ["frozen mixed veg", 320, "g", "frozen"],
+  ]},
+  22: {name: "Plate: Ground beef + potato", extra: true, items: [
+    ["ground beef, extra-lean", 400, "g", "meat"],
+    ["yellow potatoes", 510, "g", "pantry"],
+    ["frozen mixed veg", 320, "g", "frozen"],
+  ]},
+  23: {name: "Plate: Sirloin + rice", extra: true, items: [
+    ["top sirloin", 400, "g", "meat"],
+    ["rice", 130, "g", "pantry"],
+    ["frozen mixed veg", 320, "g", "frozen"],
+    ["oil", 10, "g", "pantry"],
+  ]},
+  24: {name: "Plate: Sirloin + potato", extra: true, items: [
+    ["top sirloin", 400, "g", "meat"],
+    ["yellow potatoes", 620, "g", "pantry"],
+    ["frozen mixed veg", 320, "g", "frozen"],
+    ["oil", 10, "g", "pantry"],
+  ]},
+  25: {name: "Plate: White fish + rice", extra: true, items: [
+    ["white fish (cod or tilapia)", 480, "g", "meat"],
+    ["rice", 145, "g", "pantry"],
+    ["frozen mixed veg", 320, "g", "frozen"],
+    ["oil", 15, "g", "pantry"],
+  ]},
+  26: {name: "Plate: White fish + potato", extra: true, items: [
+    ["white fish (cod or tilapia)", 480, "g", "meat"],
+    ["yellow potatoes", 670, "g", "pantry"],
+    ["frozen mixed veg", 320, "g", "frozen"],
+    ["oil", 15, "g", "pantry"],
+  ]},
+  27: {name: "Plate: Salmon + rice", extra: true, items: [
+    ["salmon fillet, farmed", 320, "g", "meat"],
+    ["rice", 120, "g", "pantry"],
+    ["frozen mixed veg", 320, "g", "frozen"],
+  ]},
+  28: {name: "Plate: Salmon + potato", extra: true, items: [
+    ["salmon fillet, farmed", 320, "g", "meat"],
+    ["yellow potatoes", 560, "g", "pantry"],
+    ["frozen mixed veg", 320, "g", "frozen"],
   ]},
 };
 const PAIRS = {A:[3,1], B:[4,5], C:[9,7], D:[11,8], E:[2,10], F:[6,12]};
