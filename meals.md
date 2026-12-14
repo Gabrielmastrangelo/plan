@@ -1,6 +1,6 @@
 # Meals — when to eat, what to eat
 
-**Two plans, one kitchen.** Lunch and dinner are the same pot for both of us ([Food](food.md)). **Gabe** eats the big containers and **Mara** the small ones. Breakfast and snacks are different for each, and they're all listed below.
+**Two plans, one kitchen.** Lunch and dinner are the same pot for both of us ([Food](food.md)). **Gabe** eats the big containers and **Mara** the small ones. Want plain meat + rice or potato instead of a container? Use the [simple plate](food.md#plate): same calories, sized for both. Breakfast and snacks are different for each, and they're all listed below.
 
 **The rule for both:** anything unplanned adds to the day. It never replaces a meal.
 

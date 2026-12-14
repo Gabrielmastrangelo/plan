@@ -440,6 +440,35 @@ p.credit{font-size:.7em;color:#888;margin:.2em 0 1em}
 
 ---
 
+<a id="plate"></a>
+## Simple plate — protein + rice or potato + veg
+
+**For when you'd rather just cook meat and a carb.** Like the tired nights, one plate replaces **one container**, at the same calories. Pick a protein, pick rice **or** potato, add veg. Cook it in one go for both of you and plate the two sizes.
+
+**How to weigh:** meat and fish **raw**, rice **dry**, potatoes **raw** (weigh before cooking, like the recipes). **Veg:** Gabe 200 g, Mara 120 g (frozen mix, broccoli, green beans, salad).
+
+| Protein | 🔵 Gabe (big) | 🟢 Mara (small) | Both together: buy / cook | Oil in the pan, for both |
+|---|---|---|---|---|
+| **Chicken breast** | 250 g · rice 80 g **or** potato 390 g · **≈ 750 · 65 g** | 150 g · rice 50 g **or** potato 230 g · **≈ 445 · 39 g** | 400 g · rice 130 g **or** potato 620 g | 1 tbsp |
+| **Extra-lean ground beef (90%)** ★ | 250 g · rice 70 g **or** potato 320 g · **≈ 750 · 60 g** | 150 g · rice 40 g **or** potato 190 g · **≈ 450 · 35 g** | 400 g · rice 110 g **or** potato 510 g | none, it cooks in its own fat |
+| **Sirloin steak, fat trimmed** ★ | 250 g · rice 80 g **or** potato 390 g · **≈ 745 · 65 g** | 150 g · rice 50 g **or** potato 230 g · **≈ 445 · 39 g** | 400 g · rice 130 g **or** potato 620 g | 2 tsp |
+| **White fish** (cod, tilapia) | 300 g · rice 90 g **or** potato 420 g · **≈ 740 · 65 g** | 180 g · rice 55 g **or** potato 250 g · **≈ 445 · 40 g** | 480 g · rice 145 g **or** potato 670 g | 1 tbsp |
+| **Salmon, farmed (Atlantic)** | 200 g · rice 75 g **or** potato 350 g · **≈ 750 · 50 g** | 120 g · rice 45 g **or** potato 210 g · **≈ 450 · 30 g** | 320 g · rice 120 g **or** potato 560 g | none, bake it |
+
+*(kcal · protein per plate, veg and oil included)*
+
+- **The meat package is the plan:** for chicken, beef and steak, **one 400 g pack = both plates** (250 g Gabe, 150 g Mara). Split it before cooking.
+- **Potatoes:** boil, microwave or air-fry them **without oil**. The only oil is the pan oil in the table. Skin on is fine.
+- **Beef at 93% lean** (like recipe 3): add 15 g rice for Gabe and 10 g for Mara (or 70 g / 40 g potato). Don't drain the fat; the numbers count it.
+- **Wild salmon** (sockeye, coho) is much leaner: use the **sirloin row** (same weights, 2 tsp oil).
+- **Farmed salmon has less protein** (≈ 50 g for Gabe, ≈ 30 g for Mara). Fine 1–2 times a week. It's the omega-3 meal.
+- **Cook it through:** chicken and ground beef with no pink left (a thermometer reads 74 °C / 71 °C). Fish is done when it's opaque and flakes. Salmon: 200 °C oven, 12–15 min. Steak can stay pink inside.
+- **Season freely:** salt, pepper, garlic, lime, herbs, paprika, chimichurri made with vinegar, salsa, hot sauce, soy sauce. **Not free:** butter, cream sauces, mayo, cheese.
+- **Iron (Mara):** the ★ beef plates are the iron ones. Add lime, peppers or tomato, and no coffee or tea within an hour.
+- **Swapping in while there are containers in the fridge?** Same as the tired nights: that container is now a day older and still has to be eaten by day 4. Leftovers go in the fridge within 1 h.
+
+---
+
 ## Backups — if a recipe gets crossed out
 
 Tuna & chickpea pasta salad · Korean beef bowl · picadinho · frango com quiabo · arroz con pollo · tacu tacu. Ask for the recipe, sized to the same 4 big + 4 small.
